@@ -42,6 +42,12 @@
       <guid>https://supercodepower.com/what-can-cdp-do-in-browser-use</guid>
     </item>
     <item>
+      <title>我的代码我做主 - 肘子的 Swift 周报 #164</title>
+      <link>https://fatbobman.com/zh/weekly/issue-164/</link>
+      <description>创建这个博客的初衷是为了记录在学习过程中碰到的问题。随着读者的增多，现在也会有意识地写一些适合更多人阅读的文章。这里不仅是技术的备忘录，更是与作者世界沟通的桥梁。</description>
+      <guid>https://fatbobman.com/zh/weekly/issue-164/</guid>
+    </item>
+    <item>
       <title>大众的 macOS，还是开发者的 macOS？ - 肘子的 Swift 周报 #163</title>
       <link>https://fatbobman.com/zh/weekly/issue-163/</link>
       <description>创建这个博客的初衷是为了记录在学习过程中碰到的问题。随着读者的增多，现在也会有意识地写一些适合更多人阅读的文章。这里不仅是技术的备忘录，更是与作者世界沟通的桥梁。</description>
@@ -52,12 +58,6 @@
       <link>https://fatbobman.com/zh/weekly/issue-162/</link>
       <description>创建这个博客的初衷是为了记录在学习过程中碰到的问题。随着读者的增多，现在也会有意识地写一些适合更多人阅读的文章。这里不仅是技术的备忘录，更是与作者世界沟通的桥梁。</description>
       <guid>https://fatbobman.com/zh/weekly/issue-162/</guid>
-    </item>
-    <item>
-      <title>参与学生移动应用大赛有感 - 肘子的 Swift 周报 #161</title>
-      <link>https://fatbobman.com/zh/weekly/issue-161/</link>
-      <description>创建这个博客的初衷是为了记录在学习过程中碰到的问题。随着读者的增多，现在也会有意识地写一些适合更多人阅读的文章。这里不仅是技术的备忘录，更是与作者世界沟通的桥梁。</description>
-      <guid>https://fatbobman.com/zh/weekly/issue-161/</guid>
     </item>
     <item>
       <title>如何解决 Unexpected token =</title>
@@ -98,19 +98,19 @@
     <item>
       <title>后疫情时代下美国 CS Master 申请纪实</title>
       <link>https://halfrost.com/halfrost_2021/</link>
-      <description>后疫情时代，美国CS Master申请困难重重，本文揭秘申请全过程。</description>
+      <description>后疫情时代，美国CS硕士申请困难重重，本文分享申请经验与心得。</description>
       <guid>https://halfrost.com/halfrost_2021/</guid>
     </item>
     <item>
       <title>下一个五年计划起航 ！</title>
       <link>https://halfrost.com/halfrost_2020/</link>
-      <description>五年计划启航，回顾2020年疫情与建设奇迹。</description>
+      <description>下一个五年计划启航，回顾2020年疫情下的武汉与火神山、雷神山建设。</description>
       <guid>https://halfrost.com/halfrost_2020/</guid>
     </item>
     <item>
       <title>面试中 LRU / LFU 的青铜与王者</title>
       <link>https://halfrost.com/lru_lfu_interview/</link>
-      <description>深入解析LRU/LFU缓存淘汰算法，面试必备！</description>
+      <description>解析LRU和LFU缓存算法，探讨面试中的关键点。</description>
       <guid>https://halfrost.com/lru_lfu_interview/</guid>
     </item>
     <item>
@@ -230,19 +230,19 @@
     <item>
       <title>Bytepiece 0.8.0：更高效的Unigram Tokenizer</title>
       <link>https://spaces.ac.cn/archives/12024</link>
-      <description>Bytepiece 0.8.0升级，Unigram Tokenizer效率提升。</description>
+      <description>Bytepiece 0.8.0升级，Unigram Tokenizer更高效。</description>
       <guid>https://spaces.ac.cn/archives/12024</guid>
     </item>
     <item>
       <title>Muon背后的优化理论：1. 全量、随机与动量</title>
       <link>https://spaces.ac.cn/archives/12014</link>
-      <description>Muon优化器背后的理论分析，平衡理论与实践复杂性。</description>
+      <description>深入剖析Muon优化器背后的优化理论，探讨全量、随机与动量。</description>
       <guid>https://spaces.ac.cn/archives/12014</guid>
     </item>
     <item>
       <title>最佳学习率调度的变分估计</title>
       <link>https://spaces.ac.cn/archives/12010</link>
-      <description>新论文提出将训练简化为微分方程，通过变分估计优化学习率调度。</description>
+      <description>论文提出将训练动态简化为一维微分方程，通过变分估计实现最佳学习率调度。</description>
       <guid>https://spaces.ac.cn/archives/12010</guid>
     </item>
     <item>
@@ -290,43 +290,43 @@
     <item>
       <title>中秋与国庆</title>
       <link>https://www.gtdstudy.com/posts/2026-10-3-open-your-eye/</link>
-      <description>中秋国庆双节，思念家乡与亲人，观影感受深刻反战电影。</description>
+      <description>中秋国庆双节，回忆与感悟交织。</description>
       <guid>https://www.gtdstudy.com/posts/2026-10-3-open-your-eye/</guid>
     </item>
     <item>
       <title>深呼吸</title>
       <link>https://www.gtdstudy.com/posts/2026-09-21-deep-breath/</link>
-      <description>一周内Awesome-Jev仓库星标破千，项目活跃，分享成长喜悦。</description>
+      <description>一周内Awesome-Jev仓库星标破千，Jev议题迭代迅速。</description>
       <guid>https://www.gtdstudy.com/posts/2026-09-21-deep-breath/</guid>
     </item>
     <item>
       <title>Axiom 设计系统</title>
       <link>https://roriri.one/2026/10/15/ax-design/</link>
-      <description>初代设计系统经典，新版本却失趣味。</description>
+      <description>初代设计系统趣与美的完美融合，新系统却失色不少。</description>
       <guid>https://roriri.one/2026/10/15/ax-design/</guid>
     </item>
     <item>
       <title>我吃到了那颗梦寐以求的小药丸</title>
       <link>https://roriri.one/2026/08/06/adhd-pills/</link>
-      <description>患者经历繁琐流程后，终于获得治疗ADHD的药物。</description>
+      <description>ADHD患者求医经历，从繁琐流程到获得药物。</description>
       <guid>https://roriri.one/2026/08/06/adhd-pills/</guid>
     </item>
     <item>
       <title>Sneakerweb：互联网的脆弱与韧性</title>
       <link>https://roriri.one/2026/07/09/sneakerweb/</link>
-      <description>探讨互联网内容传播的演变，从便捷到脆弱，再到韧性。</description>
+      <description>探讨互联网内容传播的脆弱与韧性，以古巴离线内容系统为例。</description>
       <guid>https://roriri.one/2026/07/09/sneakerweb/</guid>
     </item>
     <item>
       <title>Fragments 0x0027</title>
       <link>https://lenciel.com/2026/11/fragments-0x0027/</link>
-      <description>探讨反馈回路在智能提升中的作用与局限。</description>
+      <description>探讨反馈回路是否能无限提升智能。</description>
       <guid>https://lenciel.com/2026/11/fragments-0x0027/</guid>
     </item>
     <item>
       <title>Fragments 0x0026</title>
       <link>https://lenciel.com/2026/11/fragments-0x0026/</link>
-      <description>玩家对游戏内消费不满，却忽视赌博本质。</description>
+      <description>玩家对游戏内充值与回报失衡的抱怨。</description>
       <guid>https://lenciel.com/2026/11/fragments-0x0026/</guid>
     </item>
     <item>
@@ -446,19 +446,19 @@
     <item>
       <title>2026 HK 说走就走下篇</title>
       <link>https://battlele.com/2026-hongkong-tour-2/</link>
-      <description>香港之旅，惊喜戒指重现，体验新皇岗口岸与便捷通关。</description>
+      <description>香港之旅惊喜连连，戒指失而复得，体验新皇岗口岸24小时通关。</description>
       <guid>https://battlele.com/2026-hongkong-tour-2/</guid>
     </item>
     <item>
       <title>2026 HK 说走就走上篇</title>
       <link>https://battlele.com/2026-hongkong-tour-1/</link>
-      <description>香港黑车维权难，跨国通话费用陷阱多。</description>
+      <description>香港黑车坐地起价，维权困难重重。</description>
       <guid>https://battlele.com/2026-hongkong-tour-1/</guid>
     </item>
     <item>
       <title>2026 关西八日游下篇</title>
       <link>https://battlele.com/2026-kansai-tour-2/</link>
-      <description>奈良古都漫步，体验京味早餐，逛新京极商店街。</description>
+      <description>奈良之游，体验弥生轩早餐，漫步新京极商店街。</description>
       <guid>https://battlele.com/2026-kansai-tour-2/</guid>
     </item>
     <item>
@@ -500,13 +500,13 @@
     <item>
       <title>2026.11.12</title>
       <link>https://www.justzht.com/2026-11-12/</link>
-      <description>E39失灵，Expedition救急，年末不搬家，考虑换车。</description>
+      <description>手动挡宝马E39故障，考虑结束两个月体验。</description>
       <guid>https://www.justzht.com/2026-11-12/</guid>
     </item>
     <item>
       <title>2026.11.1</title>
       <link>https://www.justzht.com/2026-11-1/</link>
-      <description>诉讼结束，渲染系统完工，湾区万圣节奇遇。</description>
+      <description>诉讼结束，渲染系统完工，万圣节与友共度。</description>
       <guid>https://www.justzht.com/2026-11-1/</guid>
     </item>
     <item>
