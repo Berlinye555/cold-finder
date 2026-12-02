@@ -98,19 +98,19 @@
     <item>
       <title>后疫情时代下美国 CS Master 申请纪实</title>
       <link>https://halfrost.com/halfrost_2021/</link>
-      <description>后疫情时代，美国CS硕士申请困难重重，本文分享申请经验与心得。</description>
+      <description>后疫情时代，美国CS硕士申请路途艰难，本文揭秘申请全流程及心得。</description>
       <guid>https://halfrost.com/halfrost_2021/</guid>
     </item>
     <item>
       <title>下一个五年计划起航 ！</title>
       <link>https://halfrost.com/halfrost_2020/</link>
-      <description>下一个五年计划启航，回顾2020年疫情下的武汉与火神山、雷神山建设。</description>
+      <description>下一个五年计划启航，回顾2020疫情与火神山、雷神山建设。</description>
       <guid>https://halfrost.com/halfrost_2020/</guid>
     </item>
     <item>
       <title>面试中 LRU / LFU 的青铜与王者</title>
       <link>https://halfrost.com/lru_lfu_interview/</link>
-      <description>解析LRU和LFU缓存算法，探讨面试中的关键点。</description>
+      <description>解析LRU和LFU缓存算法，揭秘面试难题。</description>
       <guid>https://halfrost.com/lru_lfu_interview/</guid>
     </item>
     <item>
@@ -132,6 +132,12 @@
       <guid>http://www.ruanyifeng.com/blog/2026/11/weekly-issue-419.html</guid>
     </item>
     <item>
+      <title>给亲爱的菲特们</title>
+      <link>https://www.hecaitou.com/2026/12/a-note-to-my-dear-buffetts.html</link>
+      <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
+      <guid>https://www.hecaitou.com/2026/12/a-note-to-my-dear-buffetts.html</guid>
+    </item>
+    <item>
       <title>考验人性</title>
       <link>https://www.hecaitou.com/2026/11/testing-human-nature.html</link>
       <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
@@ -142,30 +148,6 @@
       <link>https://www.hecaitou.com/2026/11/entertainment-in-bad-faith.html</link>
       <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
       <guid>https://www.hecaitou.com/2026/11/entertainment-in-bad-faith.html</guid>
-    </item>
-    <item>
-      <title>带头休个假</title>
-      <link>https://www.hecaitou.com/2026/11/someone-has-to-take-a-break-first.html</link>
-      <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
-      <guid>https://www.hecaitou.com/2026/11/someone-has-to-take-a-break-first.html</guid>
-    </item>
-    <item>
-      <title>是微服务架构不香还是云不香？</title>
-      <link>https://coolshell.cn/articles/22422.html</link>
-      <description>骨灰级程序员。擅长领域：专注底层，C++，JAVA，UNIX/LINUX等。</description>
-      <guid>https://coolshell.cn/articles/22422.html</guid>
-    </item>
-    <item>
-      <title>我看ChatGPT: 为啥谷歌掉了千亿美金</title>
-      <link>https://coolshell.cn/articles/22398.html</link>
-      <description>骨灰级程序员。擅长领域：专注底层，C++，JAVA，UNIX/LINUX等。</description>
-      <guid>https://coolshell.cn/articles/22398.html</guid>
-    </item>
-    <item>
-      <title>聊聊 nostr 和 审查</title>
-      <link>https://coolshell.cn/articles/22367.html</link>
-      <description>骨灰级程序员。擅长领域：专注底层，C++，JAVA，UNIX/LINUX等。</description>
-      <guid>https://coolshell.cn/articles/22367.html</guid>
     </item>
     <item>
       <title>2016 年，我做过一次 AI 写代码创业</title>
@@ -204,6 +186,12 @@
       <guid>https://www.changhai.org/articles/science/mathematics/collection1/ICM.php</guid>
     </item>
     <item>
+      <title>《東方広東語辞典》第二版</title>
+      <link>https://blog.yitianshijie.net/2026/12/01/toho-cantonese-japanese-dictionary-2nd-edition/</link>
+      <description>代表文章：《[李如一 | 论推荐之难](</description>
+      <guid>https://blog.yitianshijie.net/2026/12/01/toho-cantonese-japanese-dictionary-2nd-edition/</guid>
+    </item>
+    <item>
       <title>Ouji Gen’ei (往時幻影)</title>
       <link>https://blog.yitianshijie.net/2026/11/30/vision-from-the-past/</link>
       <description>代表文章：《[李如一 | 论推荐之难](</description>
@@ -228,9 +216,15 @@
       <guid>http://weiwuhui.com/11122.html</guid>
     </item>
     <item>
+      <title>如何让GDN2更稳定一些？（二）</title>
+      <link>https://spaces.ac.cn/archives/12029</link>
+      <description>探讨GDN2稳定性修正方案，推广至更宽松情形。</description>
+      <guid>https://spaces.ac.cn/archives/12029</guid>
+    </item>
+    <item>
       <title>Bytepiece 0.8.0：更高效的Unigram Tokenizer</title>
       <link>https://spaces.ac.cn/archives/12024</link>
-      <description>Bytepiece 0.8.0升级，Unigram Tokenizer更高效。</description>
+      <description>Bytepiece 0.8.0升级，Unigram Tokenizer效率提升。</description>
       <guid>https://spaces.ac.cn/archives/12024</guid>
     </item>
     <item>
@@ -238,12 +232,6 @@
       <link>https://spaces.ac.cn/archives/12014</link>
       <description>深入剖析Muon优化器背后的优化理论，探讨全量、随机与动量。</description>
       <guid>https://spaces.ac.cn/archives/12014</guid>
-    </item>
-    <item>
-      <title>最佳学习率调度的变分估计</title>
-      <link>https://spaces.ac.cn/archives/12010</link>
-      <description>论文提出将训练动态简化为一维微分方程，通过变分估计实现最佳学习率调度。</description>
-      <guid>https://spaces.ac.cn/archives/12010</guid>
     </item>
     <item>
       <title>在香港骑共享单车：访客视角的经验</title>
@@ -284,56 +272,56 @@
     <item>
       <title>一代版本一代神</title>
       <link>https://www.gtdstudy.com/posts/2026-11-01-new-version-new-god/</link>
-      <description>AI短剧新版本，草根逆袭成神。</description>
+      <description>AI短剧崛起，剧本精彩，草根逆袭成神。</description>
       <guid>https://www.gtdstudy.com/posts/2026-11-01-new-version-new-god/</guid>
     </item>
     <item>
       <title>中秋与国庆</title>
       <link>https://www.gtdstudy.com/posts/2026-10-3-open-your-eye/</link>
-      <description>中秋国庆双节，回忆与感悟交织。</description>
+      <description>中秋国庆双节，思念家乡与亲人，观影《欢迎来龙餐馆》，感受战争与人性。</description>
       <guid>https://www.gtdstudy.com/posts/2026-10-3-open-your-eye/</guid>
     </item>
     <item>
       <title>深呼吸</title>
       <link>https://www.gtdstudy.com/posts/2026-09-21-deep-breath/</link>
-      <description>一周内Awesome-Jev仓库星标破千，Jev议题迭代迅速。</description>
+      <description>一周内Awesome-Jev星标破千，项目热度高。</description>
       <guid>https://www.gtdstudy.com/posts/2026-09-21-deep-breath/</guid>
     </item>
     <item>
       <title>Axiom 设计系统</title>
       <link>https://roriri.one/2026/10/15/ax-design/</link>
-      <description>初代设计系统趣与美的完美融合，新系统却失色不少。</description>
+      <description>初代设计系统经典，新版本各有遗憾。</description>
       <guid>https://roriri.one/2026/10/15/ax-design/</guid>
     </item>
     <item>
       <title>我吃到了那颗梦寐以求的小药丸</title>
       <link>https://roriri.one/2026/08/06/adhd-pills/</link>
-      <description>ADHD患者求医经历，从繁琐流程到获得药物。</description>
+      <description>经历波折，我终于吃到了治疗ADHD的小药丸。</description>
       <guid>https://roriri.one/2026/08/06/adhd-pills/</guid>
     </item>
     <item>
       <title>Sneakerweb：互联网的脆弱与韧性</title>
       <link>https://roriri.one/2026/07/09/sneakerweb/</link>
-      <description>探讨互联网内容传播的脆弱与韧性，以古巴离线内容系统为例。</description>
+      <description>探讨互联网内容传播的脆弱与韧性，从古巴离线内容系统看信息流通的变迁。</description>
       <guid>https://roriri.one/2026/07/09/sneakerweb/</guid>
+    </item>
+    <item>
+      <title>断崖(1)</title>
+      <link>https://lenciel.com/2026/12/the-cliff-1/</link>
+      <description>二值开关神经网络能计算心理过程，影响计算机架构设计，催生计算主义哲学。</description>
+      <guid>https://lenciel.com/2026/12/the-cliff-1/</guid>
     </item>
     <item>
       <title>Fragments 0x0027</title>
       <link>https://lenciel.com/2026/11/fragments-0x0027/</link>
-      <description>探讨反馈回路是否能无限提升智能。</description>
+      <description>探讨反馈回路对智能提升的极限。</description>
       <guid>https://lenciel.com/2026/11/fragments-0x0027/</guid>
     </item>
     <item>
       <title>Fragments 0x0026</title>
       <link>https://lenciel.com/2026/11/fragments-0x0026/</link>
-      <description>玩家对游戏内充值与回报失衡的抱怨。</description>
+      <description>玩家对游戏内消费不满，却不对赌场本身发声。</description>
       <guid>https://lenciel.com/2026/11/fragments-0x0026/</guid>
-    </item>
-    <item>
-      <title>Fragments 0x0025</title>
-      <link>https://lenciel.com/2026/11/fragments-0x0025/</link>
-      <description/>
-      <guid>https://lenciel.com/2026/11/fragments-0x0025/</guid>
     </item>
     <item>
       <title>顺时针、逆时针</title>
@@ -446,19 +434,19 @@
     <item>
       <title>2026 HK 说走就走下篇</title>
       <link>https://battlele.com/2026-hongkong-tour-2/</link>
-      <description>香港之旅惊喜连连，戒指失而复得，体验新皇岗口岸24小时通关。</description>
+      <description>香港之旅，失而复得戒指，体验新皇岗口岸一地两检。</description>
       <guid>https://battlele.com/2026-hongkong-tour-2/</guid>
     </item>
     <item>
       <title>2026 HK 说走就走上篇</title>
       <link>https://battlele.com/2026-hongkong-tour-1/</link>
-      <description>香港黑车坐地起价，维权困难重重。</description>
+      <description>香港黑车坐地起价，投诉过程艰难，警方建议放弃追责。</description>
       <guid>https://battlele.com/2026-hongkong-tour-1/</guid>
     </item>
     <item>
       <title>2026 关西八日游下篇</title>
       <link>https://battlele.com/2026-kansai-tour-2/</link>
-      <description>奈良之游，体验弥生轩早餐，漫步新京极商店街。</description>
+      <description>奈良古城漫步，体验京都传统早餐，漫步新京极商店街。</description>
       <guid>https://battlele.com/2026-kansai-tour-2/</guid>
     </item>
     <item>
@@ -500,13 +488,13 @@
     <item>
       <title>2026.11.12</title>
       <link>https://www.justzht.com/2026-11-12/</link>
-      <description>手动挡宝马E39故障，考虑结束两个月体验。</description>
+      <description>E39故障，赶忙开Expedition赴约，反思车辆与生活。</description>
       <guid>https://www.justzht.com/2026-11-12/</guid>
     </item>
     <item>
       <title>2026.11.1</title>
       <link>https://www.justzht.com/2026-11-1/</link>
-      <description>诉讼结束，渲染系统完工，万圣节与友共度。</description>
+      <description>诉讼结束，项目进展，湾区万圣节趣事。</description>
       <guid>https://www.justzht.com/2026-11-1/</guid>
     </item>
     <item>
