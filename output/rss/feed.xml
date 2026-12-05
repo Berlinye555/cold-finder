@@ -98,19 +98,19 @@
     <item>
       <title>后疫情时代下美国 CS Master 申请纪实</title>
       <link>https://halfrost.com/halfrost_2021/</link>
-      <description>后疫情时代美国CS硕士申请挑战多，本文揭秘申请全过程。</description>
+      <description>后疫情时代下美国 CS Master 申请纪实</description>
       <guid>https://halfrost.com/halfrost_2021/</guid>
     </item>
     <item>
       <title>下一个五年计划起航 ！</title>
       <link>https://halfrost.com/halfrost_2020/</link>
-      <description>回顾2020疫情挑战，展望未来五年计划。</description>
+      <description>下一个五年计划起航，回顾2020年疫情下的武汉与全国抗疫精神。</description>
       <guid>https://halfrost.com/halfrost_2020/</guid>
     </item>
     <item>
       <title>面试中 LRU / LFU 的青铜与王者</title>
       <link>https://halfrost.com/lru_lfu_interview/</link>
-      <description>解析LRU/LFU缓存算法，面试必备技巧。</description>
+      <description>剖析面试必备LRU/LFU缓存淘汰算法，区分青铜与王者技巧。</description>
       <guid>https://halfrost.com/lru_lfu_interview/</guid>
     </item>
     <item>
@@ -210,6 +210,12 @@
       <guid>http://weiwuhui.com/11122.html</guid>
     </item>
     <item>
+      <title>从子串到词：无监督分词的边界校准</title>
+      <link>https://spaces.ac.cn/archives/12036</link>
+      <description>解析无监督分词算法中子串与词边界校准的缺失部分。</description>
+      <guid>https://spaces.ac.cn/archives/12036</guid>
+    </item>
+    <item>
       <title>如何让GDN2更稳定一些？（二）</title>
       <link>https://spaces.ac.cn/archives/12029</link>
       <description>探讨GDN2稳定性修正方案，推广至更宽松情形。</description>
@@ -218,14 +224,8 @@
     <item>
       <title>Bytepiece 0.8.0：更高效的Unigram Tokenizer</title>
       <link>https://spaces.ac.cn/archives/12024</link>
-      <description>Bytepiece 0.8.0升级，Unigram Tokenizer更高效。</description>
+      <description>Bytepiece 0.8.0升级，Unigram Tokenizer效率更高。</description>
       <guid>https://spaces.ac.cn/archives/12024</guid>
-    </item>
-    <item>
-      <title>Muon背后的优化理论：1. 全量、随机与动量</title>
-      <link>https://spaces.ac.cn/archives/12014</link>
-      <description>深入剖析Muon优化器背后的理论优化方法。</description>
-      <guid>https://spaces.ac.cn/archives/12014</guid>
     </item>
     <item>
       <title>在香港骑共享单车：访客视角的经验</title>
@@ -272,50 +272,50 @@
     <item>
       <title>中秋与国庆</title>
       <link>https://www.gtdstudy.com/posts/2026-10-3-open-your-eye/</link>
-      <description>中秋国庆之际，怀念亲人，品味电影《欢迎来龙餐馆》。</description>
+      <description>中秋国庆双节，怀念亲人，观影感悟。</description>
       <guid>https://www.gtdstudy.com/posts/2026-10-3-open-your-eye/</guid>
     </item>
     <item>
       <title>深呼吸</title>
       <link>https://www.gtdstudy.com/posts/2026-09-21-deep-breath/</link>
-      <description>一周内Awesome-Jev星标破千，项目方向迭代迅速。</description>
+      <description>一周内，Awesome-Jev 仓库星标破千，项目活跃度惊人。</description>
       <guid>https://www.gtdstudy.com/posts/2026-09-21-deep-breath/</guid>
     </item>
     <item>
       <title>Axiom 设计系统</title>
       <link>https://roriri.one/2026/10/15/ax-design/</link>
-      <description>初代设计系统趣味性与平衡之美。</description>
+      <description>初代设计系统经典，新版本却失趣。</description>
       <guid>https://roriri.one/2026/10/15/ax-design/</guid>
     </item>
     <item>
       <title>我吃到了那颗梦寐以求的小药丸</title>
       <link>https://roriri.one/2026/08/06/adhd-pills/</link>
-      <description>从求诊困难到顺利用药，作者分享了自己治疗ADHD的心路历程。</description>
+      <description>ADHD患者求医之路坎坷，终获有效治疗。</description>
       <guid>https://roriri.one/2026/08/06/adhd-pills/</guid>
     </item>
     <item>
       <title>Sneakerweb：互联网的脆弱与韧性</title>
       <link>https://roriri.one/2026/07/09/sneakerweb/</link>
-      <description>互联网时代，内容存储与传播的挑战与变革。</description>
+      <description>探讨互联网内容传播的脆弱与韧性，以古巴离线内容系统为例。</description>
       <guid>https://roriri.one/2026/07/09/sneakerweb/</guid>
+    </item>
+    <item>
+      <title>断崖(3)</title>
+      <link>https://lenciel.com/2026/12/the-cliff-3/</link>
+      <description>断崖式分手引发悲剧，每年数十万人受影响。</description>
+      <guid>https://lenciel.com/2026/12/the-cliff-3/</guid>
     </item>
     <item>
       <title>断崖(2)</title>
       <link>https://lenciel.com/2026/12/the-cliff-2/</link>
-      <description>参数失控导致系统长期陷入低谷，需巨大位移才能绕开折叠区。</description>
+      <description>系统跌落后，参数回退也无法恢复原状，需巨大反向位移才能绕过折叠区。</description>
       <guid>https://lenciel.com/2026/12/the-cliff-2/</guid>
     </item>
     <item>
       <title>断崖(1)</title>
       <link>https://lenciel.com/2026/12/the-cliff-1/</link>
-      <description>二值开关神经网络可计算心理过程，影响计算机架构与计算主义哲学。</description>
+      <description>二值神经网络可计算心理过程，影响计算机架构与计算主义哲学。</description>
       <guid>https://lenciel.com/2026/12/the-cliff-1/</guid>
-    </item>
-    <item>
-      <title>Fragments 0x0027</title>
-      <link>https://lenciel.com/2026/11/fragments-0x0027/</link>
-      <description>探讨反馈回路是否能无限提升智能。</description>
-      <guid>https://lenciel.com/2026/11/fragments-0x0027/</guid>
     </item>
     <item>
       <title>顺时针、逆时针</title>
@@ -426,22 +426,22 @@
       <guid>https://wangrufei.com/archives/402</guid>
     </item>
     <item>
+      <title>Apple Watch Ultra 4</title>
+      <link>https://battlele.com/apple-watch-ultra-4/</link>
+      <description>Apple Watch Ultra 4对比S8，换电池不划算，港版充电快。</description>
+      <guid>https://battlele.com/apple-watch-ultra-4/</guid>
+    </item>
+    <item>
       <title>2026 HK 说走就走下篇</title>
       <link>https://battlele.com/2026-hongkong-tour-2/</link>
-      <description>香港之旅惊喜连连，戒指失而复得，口岸体验独特。</description>
+      <description>喜提失而复得戒指，体验新皇岗口岸24小时通关便利。</description>
       <guid>https://battlele.com/2026-hongkong-tour-2/</guid>
     </item>
     <item>
       <title>2026 HK 说走就走上篇</title>
       <link>https://battlele.com/2026-hongkong-tour-1/</link>
-      <description>2026 HK 说走就走上篇</description>
+      <description>香港黑车坐地起价，投诉追责困难重重。</description>
       <guid>https://battlele.com/2026-hongkong-tour-1/</guid>
-    </item>
-    <item>
-      <title>2026 关西八日游下篇</title>
-      <link>https://battlele.com/2026-kansai-tour-2/</link>
-      <description>奈良之旅，体验弥生轩早餐与新京极商店街的京都风情。</description>
-      <guid>https://battlele.com/2026-kansai-tour-2/</guid>
     </item>
     <item>
       <title>About</title>
@@ -482,19 +482,19 @@
     <item>
       <title>2026.11.12</title>
       <link>https://www.justzht.com/2026-11-12/</link>
-      <description>E39打不着火，Expedition代步，思考卖车。</description>
+      <description>E39打不着火，Expedition救急，年末不搬家。</description>
       <guid>https://www.justzht.com/2026-11-12/</guid>
     </item>
     <item>
       <title>2026.11.1</title>
       <link>https://www.justzht.com/2026-11-1/</link>
-      <description>诉讼结束，渲染系统优化中，万圣节与友共度。</description>
+      <description>诉讼结束，游戏开发进展，万圣节与友相聚。</description>
       <guid>https://www.justzht.com/2026-11-1/</guid>
     </item>
     <item>
       <title>2026.10.25</title>
       <link>https://www.justzht.com/2026-10-25/</link>
-      <description>Epoch跨平台运行，新Mac助力开发，律师沟通进展。</description>
+      <description>Epoch原生运行多平台，Mac Studio新购助力开发。</description>
       <guid>https://www.justzht.com/2026-10-25/</guid>
     </item>
     <item>
