@@ -42,6 +42,12 @@
       <guid>https://supercodepower.com/transformer</guid>
     </item>
     <item>
+      <title>过去几个月，我在学习与开发中使用 AI Agent 的一点体会</title>
+      <link>https://fatbobman.com/zh/posts/learning-and-building-with-ai-agents/</link>
+      <description>创建这个博客的初衷是为了记录在学习过程中碰到的问题。随着读者的增多，现在也会有意识地写一些适合更多人阅读的文章。这里不仅是技术的备忘录，更是与作者世界沟通的桥梁。</description>
+      <guid>https://fatbobman.com/zh/posts/learning-and-building-with-ai-agents/</guid>
+    </item>
+    <item>
       <title>原来 SwiftUI 曾经真有开源的念头 - 肘子的 Swift 周报 #165</title>
       <link>https://fatbobman.com/zh/weekly/issue-165/</link>
       <description>创建这个博客的初衷是为了记录在学习过程中碰到的问题。随着读者的增多，现在也会有意识地写一些适合更多人阅读的文章。这里不仅是技术的备忘录，更是与作者世界沟通的桥梁。</description>
@@ -52,12 +58,6 @@
       <link>https://fatbobman.com/zh/weekly/issue-164/</link>
       <description>创建这个博客的初衷是为了记录在学习过程中碰到的问题。随着读者的增多，现在也会有意识地写一些适合更多人阅读的文章。这里不仅是技术的备忘录，更是与作者世界沟通的桥梁。</description>
       <guid>https://fatbobman.com/zh/weekly/issue-164/</guid>
-    </item>
-    <item>
-      <title>大众的 macOS，还是开发者的 macOS？ - 肘子的 Swift 周报 #163</title>
-      <link>https://fatbobman.com/zh/weekly/issue-163/</link>
-      <description>创建这个博客的初衷是为了记录在学习过程中碰到的问题。随着读者的增多，现在也会有意识地写一些适合更多人阅读的文章。这里不仅是技术的备忘录，更是与作者世界沟通的桥梁。</description>
-      <guid>https://fatbobman.com/zh/weekly/issue-163/</guid>
     </item>
     <item>
       <title>好用的拼豆工具推荐</title>
@@ -98,19 +98,19 @@
     <item>
       <title>后疫情时代下美国 CS Master 申请纪实</title>
       <link>https://halfrost.com/halfrost_2021/</link>
-      <description>后疫情时代，美国CS Master申请路途坎坷，本文分享申请心得与经验。</description>
+      <description>后疫情时代，美国CS Master申请纪实，留学之路困难重重。</description>
       <guid>https://halfrost.com/halfrost_2021/</guid>
     </item>
     <item>
       <title>下一个五年计划起航 ！</title>
       <link>https://halfrost.com/halfrost_2020/</link>
-      <description>回顾2020，武汉抗疫，火神山雷神山奇迹诞生。</description>
+      <description>下一个五年计划启航，回顾2020年疫情与基建奇迹。</description>
       <guid>https://halfrost.com/halfrost_2020/</guid>
     </item>
     <item>
       <title>面试中 LRU / LFU 的青铜与王者</title>
       <link>https://halfrost.com/lru_lfu_interview/</link>
-      <description>解析LRU和LFU缓存算法，面试必备！</description>
+      <description>解析LRU/LFU缓存淘汰算法，面试必备！</description>
       <guid>https://halfrost.com/lru_lfu_interview/</guid>
     </item>
     <item>
@@ -132,6 +132,12 @@
       <guid>http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html</guid>
     </item>
     <item>
+      <title>代发：我的「囤积狂」母亲</title>
+      <link>https://www.hecaitou.com/2026/12/guest-post-my-hoarder-mom.html</link>
+      <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
+      <guid>https://www.hecaitou.com/2026/12/guest-post-my-hoarder-mom.html</guid>
+    </item>
+    <item>
       <title>保持乐观并且耐心</title>
       <link>https://www.hecaitou.com/2026/12/on-staying-optimistic-and-patient.html</link>
       <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
@@ -142,12 +148,6 @@
       <link>https://www.hecaitou.com/2026/12/new-york-is-too-close.html</link>
       <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
       <guid>https://www.hecaitou.com/2026/12/new-york-is-too-close.html</guid>
-    </item>
-    <item>
-      <title>求医记</title>
-      <link>https://www.hecaitou.com/2026/12/the-quest-for-a-cure.html</link>
-      <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
-      <guid>https://www.hecaitou.com/2026/12/the-quest-for-a-cure.html</guid>
     </item>
     <item>
       <title>2016 年，我做过一次 AI 写代码创业</title>
@@ -168,7 +168,7 @@
       <guid>http://blog.youxu.info/2021/11/01/after-fire/</guid>
     </item>
     <item>
-      <title>最新微博：2026 年 12 月 1 日</title>
+      <title>最新微博：2026 年 12 月 5 日</title>
       <link>https://www.changhai.org/articles/miscellaneous/blog/202611.php#latest</link>
       <description>物理学博士，科普作家。复旦大学物理系 (本科)，哥伦比亚大学物理系 (博士)。爱好包括阅读、观影、音乐、相声、散步和远足。</description>
       <guid>https://www.changhai.org/articles/miscellaneous/blog/202611.php#latest</guid>
@@ -210,24 +210,6 @@
       <guid>http://weiwuhui.com/11122.html</guid>
     </item>
     <item>
-      <title>最优截断阈值的Scaling Law</title>
-      <link>https://spaces.ac.cn/archives/12042</link>
-      <description>探讨最优截断阈值Scaling Law，结合LLM经验与实验。</description>
-      <guid>https://spaces.ac.cn/archives/12042</guid>
-    </item>
-    <item>
-      <title>从子串到词：无监督分词的边界校准</title>
-      <link>https://spaces.ac.cn/archives/12036</link>
-      <description>解析BytePiece分词算法，填补词边界校准缺失。</description>
-      <guid>https://spaces.ac.cn/archives/12036</guid>
-    </item>
-    <item>
-      <title>如何让GDN2更稳定一些？（二）</title>
-      <link>https://spaces.ac.cn/archives/12029</link>
-      <description>探讨GDN2稳定性修正方案，推广至更宽松情形。</description>
-      <guid>https://spaces.ac.cn/archives/12029</guid>
-    </item>
-    <item>
       <title>在香港骑共享单车：访客视角的经验</title>
       <link>https://hsu.cy/2026/06/hkbikeshare/</link>
       <description>他的博客网站，名字叫 Neverland，意思是：你永远不要期望从中得到一些有用的东西，但你也不可能永远找不到。</description>
@@ -266,56 +248,62 @@
     <item>
       <title>一代版本一代神</title>
       <link>https://www.gtdstudy.com/posts/2026-11-01-new-version-new-god/</link>
-      <description>AI短剧风头劲，剧本精彩引人入胜。</description>
+      <description>AI短剧崛起，剧本精彩，草根逆袭成神。</description>
       <guid>https://www.gtdstudy.com/posts/2026-11-01-new-version-new-god/</guid>
     </item>
     <item>
       <title>中秋与国庆</title>
       <link>https://www.gtdstudy.com/posts/2026-10-3-open-your-eye/</link>
-      <description>中秋国庆双节，思念家乡与亲人，观影感悟深刻。</description>
+      <description>中秋国庆双节，回忆与电影交织。</description>
       <guid>https://www.gtdstudy.com/posts/2026-10-3-open-your-eye/</guid>
     </item>
     <item>
       <title>深呼吸</title>
       <link>https://www.gtdstudy.com/posts/2026-09-21-deep-breath/</link>
-      <description>一周内Awesome-Jev星标破千，项目迭代速度惊人。</description>
+      <description>一周内Awesome-Jev仓库星标破千，项目活跃，探索Jev议题迭代速度。</description>
       <guid>https://www.gtdstudy.com/posts/2026-09-21-deep-breath/</guid>
     </item>
     <item>
       <title>Axiom 设计系统</title>
       <link>https://roriri.one/2026/10/15/ax-design/</link>
-      <description>初代设计系统经典，新系统各有迷人之处。</description>
+      <description>初代设计系统平衡趣味与专业，新系统却失趣。</description>
       <guid>https://roriri.one/2026/10/15/ax-design/</guid>
     </item>
     <item>
       <title>我吃到了那颗梦寐以求的小药丸</title>
       <link>https://roriri.one/2026/08/06/adhd-pills/</link>
-      <description>ADHD患者经历求医之路，终获药物帮助。</description>
+      <description>ADHD患者治疗经历，从求诊困难到获得支持。</description>
       <guid>https://roriri.one/2026/08/06/adhd-pills/</guid>
     </item>
     <item>
       <title>Sneakerweb：互联网的脆弱与韧性</title>
       <link>https://roriri.one/2026/07/09/sneakerweb/</link>
-      <description>互联网内容传播的脆弱与韧性对比。</description>
+      <description>探讨互联网内容传播的脆弱与韧性，以古巴离线内容系统为例。</description>
       <guid>https://roriri.one/2026/07/09/sneakerweb/</guid>
     </item>
     <item>
       <title>断崖(3)</title>
       <link>https://lenciel.com/2026/12/the-cliff-3/</link>
-      <description>断崖式分手，潘卡尼称其与数万起自杀、谋杀事件相关。</description>
+      <description>断崖式分手引发悲剧，每年数十万事件与之相关。</description>
       <guid>https://lenciel.com/2026/12/the-cliff-3/</guid>
     </item>
     <item>
       <title>断崖(2)</title>
       <link>https://lenciel.com/2026/12/the-cliff-2/</link>
-      <description>参数调整后，系统仍难回原状态，需巨大反向位移绕开折叠区。</description>
+      <description>系统跌落后，状态点难以返回原位，需巨大反向位移绕开折叠区。</description>
       <guid>https://lenciel.com/2026/12/the-cliff-2/</guid>
     </item>
     <item>
       <title>断崖(1)</title>
       <link>https://lenciel.com/2026/12/the-cliff-1/</link>
-      <description>二值开关神经网络可计算心理过程，影响计算机架构与计算主义哲学。</description>
+      <description>二值神经网络计算心理过程，影响计算机架构设计，催生计算主义哲学。</description>
       <guid>https://lenciel.com/2026/12/the-cliff-1/</guid>
+    </item>
+    <item>
+      <title>AI 不只是工具</title>
+      <link>https://kaix.in/2026/1209/</link>
+      <description>因多次更换 blog 程序，2004 年至今存留 548 篇日志，主要涉及咖啡、影音、阅读、生活记录等内容。</description>
+      <guid>https://kaix.in/2026/1209/</guid>
     </item>
     <item>
       <title>BLOG. RSS. AI.</title>
@@ -328,12 +316,6 @@
       <link>https://kaix.in/2026/1129/</link>
       <description>因多次更换 blog 程序，2004 年至今存留 548 篇日志，主要涉及咖啡、影音、阅读、生活记录等内容。</description>
       <guid>https://kaix.in/2026/1129/</guid>
-    </item>
-    <item>
-      <title>图书的插画</title>
-      <link>https://kaix.in/2026/1121/</link>
-      <description>因多次更换 blog 程序，2004 年至今存留 548 篇日志，主要涉及咖啡、影音、阅读、生活记录等内容。</description>
-      <guid>https://kaix.in/2026/1121/</guid>
     </item>
     <item>
       <title>全屋隐私网关：用两台 NAS 藏起全家的 IP</title>
@@ -428,19 +410,19 @@
     <item>
       <title>Ricoh 理光 GR IV：一台极致「偏科」的口袋机</title>
       <link>https://battlele.com/gr-4/</link>
-      <description>理光GR IV：口袋机中的偏科高手，价格波动大。</description>
+      <description>理光GR IV一机难求，高价现货成购买痛点。</description>
       <guid>https://battlele.com/gr-4/</guid>
     </item>
     <item>
       <title>Apple Watch Ultra 4</title>
       <link>https://battlele.com/apple-watch-ultra-4/</link>
-      <description>Apple Watch Ultra 4对比S8，换电池不划算，港版更优。</description>
+      <description>Apple Watch Ultra 4对比S8，换电池不如换新，续航体验更佳。</description>
       <guid>https://battlele.com/apple-watch-ultra-4/</guid>
     </item>
     <item>
       <title>2026 HK 说走就走下篇</title>
       <link>https://battlele.com/2026-hongkong-tour-2/</link>
-      <description>香港之旅惊喜连连，戒指失而复得，口岸体验独特。</description>
+      <description>香港之旅惊喜连连，戒指失而复得，体验新皇岗口岸的便捷与豪华。</description>
       <guid>https://battlele.com/2026-hongkong-tour-2/</guid>
     </item>
     <item>
@@ -482,19 +464,19 @@
     <item>
       <title>2026.12.5</title>
       <link>https://www.justzht.com/2026-12-5/</link>
-      <description>感恩节洛杉矶之旅，车辆保养与二手出售计划。</description>
+      <description>感恩节洛杉矶游玩，修车换胎，二手市场准备出售。</description>
       <guid>https://www.justzht.com/2026-12-5/</guid>
     </item>
     <item>
       <title>2026.11.12</title>
       <link>https://www.justzht.com/2026-11-12/</link>
-      <description>手动挡宝马E39故障，Expedition救急，年末考虑卖车。</description>
+      <description>E39罢工，Expedition救场，年末不搬家。</description>
       <guid>https://www.justzht.com/2026-11-12/</guid>
     </item>
     <item>
       <title>2026.11.1</title>
       <link>https://www.justzht.com/2026-11-1/</link>
-      <description>诉讼结束，游戏开发进展，万圣节湾区之旅。</description>
+      <description>诉讼结束，渲染系统优化，万圣节与友游玩。</description>
       <guid>https://www.justzht.com/2026-11-1/</guid>
     </item>
     <item>
