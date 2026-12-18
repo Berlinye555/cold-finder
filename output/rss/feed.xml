@@ -98,20 +98,26 @@
     <item>
       <title>后疫情时代下美国 CS Master 申请纪实</title>
       <link>https://halfrost.com/halfrost_2021/</link>
-      <description>后疫情时代美国CS硕士申请困难重重，本文揭秘申请全流程。</description>
+      <description>后疫情时代，美国CS Master申请困难重重，本文分享申请心得与经验。</description>
       <guid>https://halfrost.com/halfrost_2021/</guid>
     </item>
     <item>
       <title>下一个五年计划起航 ！</title>
       <link>https://halfrost.com/halfrost_2020/</link>
-      <description>回顾2020，武汉抗疫与火神山、雷神山建设，见证中国力量。</description>
+      <description>回顾2020，武汉抗疫，火神山雷神山奇迹诞生。</description>
       <guid>https://halfrost.com/halfrost_2020/</guid>
     </item>
     <item>
       <title>面试中 LRU / LFU 的青铜与王者</title>
       <link>https://halfrost.com/lru_lfu_interview/</link>
-      <description>深入解析LRU/LFU缓存算法，面试必备！</description>
+      <description>揭秘面试中LRU/LFU缓存淘汰算法的技巧与挑战。</description>
       <guid>https://halfrost.com/lru_lfu_interview/</guid>
+    </item>
+    <item>
+      <title>科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome</title>
+      <link>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html</link>
+      <description>对我来说，博客首先是一种知识管理工具，其次才是传播工具。我的技术文章，主要用来整理我还不懂的知识。我只写那些我还没有完全掌握的东西，那些我精通的东西，往往没有动力写。炫耀从来不是我的动机，好奇才是。</description>
+      <guid>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html</guid>
     </item>
     <item>
       <title>科技爱好者周刊（第 423 期）：密码学发生了什么事</title>
@@ -126,10 +132,10 @@
       <guid>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html</guid>
     </item>
     <item>
-      <title>科技爱好者周刊（第 421 期）：AI 的疯狂造富</title>
-      <link>http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html</link>
-      <description>对我来说，博客首先是一种知识管理工具，其次才是传播工具。我的技术文章，主要用来整理我还不懂的知识。我只写那些我还没有完全掌握的东西，那些我精通的东西，往往没有动力写。炫耀从来不是我的动机，好奇才是。</description>
-      <guid>http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html</guid>
+      <title>说王即王菲，是名王菲</title>
+      <link>https://www.hecaitou.com/2026/12/Merely Called Faye Wong.html</link>
+      <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
+      <guid>https://www.hecaitou.com/2026/12/Merely Called Faye Wong.html</guid>
     </item>
     <item>
       <title>罗振宇：第 12 年</title>
@@ -142,12 +148,6 @@
       <link>https://www.hecaitou.com/2026/12/the-music-i-used-to-love.html</link>
       <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
       <guid>https://www.hecaitou.com/2026/12/the-music-i-used-to-love.html</guid>
-    </item>
-    <item>
-      <title>分析型人格</title>
-      <link>https://www.hecaitou.com/2026/12/the-analytical-personality.html</link>
-      <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
-      <guid>https://www.hecaitou.com/2026/12/the-analytical-personality.html</guid>
     </item>
     <item>
       <title>2016 年，我做过一次 AI 写代码创业</title>
@@ -168,16 +168,16 @@
       <guid>http://blog.youxu.info/2021/11/01/after-fire/</guid>
     </item>
     <item>
+      <title>Latest post on Threads：2026.12.17</title>
+      <link>https://www.changhai.org/articles/miscellaneous/eblog/202609.php#latest</link>
+      <description>物理学博士，科普作家。复旦大学物理系 (本科)，哥伦比亚大学物理系 (博士)。爱好包括阅读、观影、音乐、相声、散步和远足。</description>
+      <guid>https://www.changhai.org/articles/miscellaneous/eblog/202609.php#latest</guid>
+    </item>
+    <item>
       <title>最新微博：2026 年 12 月 14 日</title>
       <link>https://www.changhai.org/articles/miscellaneous/blog/202611.php#latest</link>
       <description>物理学博士，科普作家。复旦大学物理系 (本科)，哥伦比亚大学物理系 (博士)。爱好包括阅读、观影、音乐、相声、散步和远足。</description>
       <guid>https://www.changhai.org/articles/miscellaneous/blog/202611.php#latest</guid>
-    </item>
-    <item>
-      <title>Latest post on Threads：2026.12.13</title>
-      <link>https://www.changhai.org/articles/miscellaneous/eblog/202609.php#latest</link>
-      <description>物理学博士，科普作家。复旦大学物理系 (本科)，哥伦比亚大学物理系 (博士)。爱好包括阅读、观影、音乐、相声、散步和远足。</description>
-      <guid>https://www.changhai.org/articles/miscellaneous/eblog/202609.php#latest</guid>
     </item>
     <item>
       <title>二〇二六年中国散记</title>
@@ -206,19 +206,19 @@
     <item>
       <title>BytePiece 1.0.0：通往高阶分词之路</title>
       <link>https://spaces.ac.cn/archives/12052</link>
-      <description>BytePiece 1.0.0版发布，引入高阶训练算法，迈向分词新高度。</description>
+      <description>BytePiece 1.0.0版发布，引入高阶训练算法，开启分词新纪元。</description>
       <guid>https://spaces.ac.cn/archives/12052</guid>
     </item>
     <item>
       <title>Any-Gram：迈向任意阶的统计语言模型</title>
       <link>https://spaces.ac.cn/archives/12048</link>
-      <description>Any-Gram：训练任意阶统计语言模型，一劳永逸。</description>
+      <description>推出Any-Gram，任意阶统计语言模型训练工具。</description>
       <guid>https://spaces.ac.cn/archives/12048</guid>
     </item>
     <item>
       <title>如何让GDN2更稳定一些？（三）</title>
       <link>https://spaces.ac.cn/archives/12045</link>
-      <description>探讨GDN2稳定性，提出直接参数化方案优化椭球投影修正。</description>
+      <description>探讨GDN2稳定性，提出直接参数化方法优化椭球修正方案。</description>
       <guid>https://spaces.ac.cn/archives/12045</guid>
     </item>
     <item>
@@ -260,49 +260,49 @@
     <item>
       <title>一代版本一代神</title>
       <link>https://www.gtdstudy.com/posts/2026-11-01-new-version-new-god/</link>
-      <description>AI短剧新版本，草根逆袭成神。</description>
+      <description>AI短剧崛起，剧本精彩，草根逆袭成神。</description>
       <guid>https://www.gtdstudy.com/posts/2026-11-01-new-version-new-god/</guid>
     </item>
     <item>
       <title>中秋与国庆</title>
       <link>https://www.gtdstudy.com/posts/2026-10-3-open-your-eye/</link>
-      <description>中秋国庆双节，思念家乡与亲人，观影《欢迎来龙餐馆》，感受战争与人性。</description>
+      <description>中秋国庆双节，回忆与电影交织。</description>
       <guid>https://www.gtdstudy.com/posts/2026-10-3-open-your-eye/</guid>
     </item>
     <item>
       <title>深呼吸</title>
       <link>https://www.gtdstudy.com/posts/2026-09-21-deep-breath/</link>
-      <description>一周内Awesome-Jev仓库星标破千，分享项目进展与思考。</description>
+      <description>一周内，Awesome-Jev 仓库星标破千，项目活跃，见证信息迭代速度。</description>
       <guid>https://www.gtdstudy.com/posts/2026-09-21-deep-breath/</guid>
     </item>
     <item>
       <title>Axiom 设计系统</title>
       <link>https://roriri.one/2026/10/15/ax-design/</link>
-      <description>Axiom设计系统：初代Material Design与Fluent Design的趣味与平衡之美。</description>
+      <description>初代设计系统经典，新版本需改进。</description>
       <guid>https://roriri.one/2026/10/15/ax-design/</guid>
     </item>
     <item>
       <title>我吃到了那颗梦寐以求的小药丸</title>
       <link>https://roriri.one/2026/08/06/adhd-pills/</link>
-      <description>患者历经波折终获ADHD治疗，体验不同医院流程差异。</description>
+      <description>ADHD患者求医之路艰难，换城市后终获有效治疗。</description>
       <guid>https://roriri.one/2026/08/06/adhd-pills/</guid>
     </item>
     <item>
       <title>Sneakerweb：互联网的脆弱与韧性</title>
       <link>https://roriri.one/2026/07/09/sneakerweb/</link>
-      <description>探讨互联网内容的存储与传播，从古至今的变化与挑战。</description>
+      <description>互联网的脆弱与韧性，Sneakerweb探讨内容传播的演变。</description>
       <guid>https://roriri.one/2026/07/09/sneakerweb/</guid>
     </item>
     <item>
       <title>断崖(3)</title>
       <link>https://lenciel.com/2026/12/the-cliff-3/</link>
-      <description>断崖式分手导致悲剧，每年数十万人受影响。</description>
+      <description>断崖式分手引发悲剧，每年数万事件与之相关。</description>
       <guid>https://lenciel.com/2026/12/the-cliff-3/</guid>
     </item>
     <item>
       <title>断崖(2)</title>
       <link>https://lenciel.com/2026/12/the-cliff-2/</link>
-      <description>系统跌落后，状态点无法沿原路返回，需巨大反向位移绕开折叠区。</description>
+      <description>参数调整无法逆转跌落，系统长期锁定低谷。</description>
       <guid>https://lenciel.com/2026/12/the-cliff-2/</guid>
     </item>
     <item>
@@ -330,6 +330,12 @@
       <guid>https://kaix.in/2026/1129/</guid>
     </item>
     <item>
+      <title>Pinky：让 AI 用上你的手机，关键一步你说了算</title>
+      <link>https://diygod.cc/pinky</link>
+      <description>作品：RSSHub、RSSHub Radar、DPlayer、APlayer。</description>
+      <guid>https://diygod.cc/pinky</guid>
+    </item>
+    <item>
       <title>全屋隐私网关：用两台 NAS 藏起全家的 IP</title>
       <link>https://diygod.cc/home-gateway</link>
       <description>作品：RSSHub、RSSHub Radar、DPlayer、APlayer。</description>
@@ -340,12 +346,6 @@
       <link>https://diygod.cc/2025</link>
       <description>作品：RSSHub、RSSHub Radar、DPlayer、APlayer。</description>
       <guid>https://diygod.cc/2025</guid>
-    </item>
-    <item>
-      <title>欧洲旅游VLOG | 巴塞罗那 罗马 梵蒂冈 威尼斯 米兰 苏黎世 因特拉肯 巴黎</title>
-      <link>https://diygod.cc/europe-travel</link>
-      <description>作品：RSSHub、RSSHub Radar、DPlayer、APlayer。</description>
-      <guid>https://diygod.cc/europe-travel</guid>
     </item>
     <item>
       <title>Not Today, So Today</title>
@@ -422,19 +422,19 @@
     <item>
       <title>私家车年检周期与费用备忘录</title>
       <link>https://battlele.com/car-inspection-guide/</link>
-      <description>私家车年检周期与费用一目了然，轻松应对政策变化。</description>
+      <description>私家车年检周期与费用备忘录</description>
       <guid>https://battlele.com/car-inspection-guide/</guid>
     </item>
     <item>
       <title>迟到两年的跨年碎片：2025 元旦上海小记</title>
       <link>https://battlele.com/2025-new-year-shanghai-trip/</link>
-      <description>元旦上海行，体验城市魅力与跨年氛围。</description>
+      <description>元旦上海行，跨年体验与回忆。</description>
       <guid>https://battlele.com/2025-new-year-shanghai-trip/</guid>
     </item>
     <item>
       <title>十年五车：我的公路车进阶之路</title>
       <link>https://battlele.com/my-five-road-bikes/</link>
-      <description>十年骑行，五辆车见证成长，揭秘我的公路车进阶之路。</description>
+      <description>十年五车，记录骑行装备升级之路。</description>
       <guid>https://battlele.com/my-five-road-bikes/</guid>
     </item>
     <item>
@@ -474,22 +474,22 @@
       <guid>https://s5s5.me/4292</guid>
     </item>
     <item>
+      <title>2026.12.17</title>
+      <link>https://www.justzht.com/2026-12-17/</link>
+      <description>车主拥有四辆豪车，日常以卡宴为主，计划卖掉Expedition和525i。</description>
+      <guid>https://www.justzht.com/2026-12-17/</guid>
+    </item>
+    <item>
       <title>2026.12.5</title>
       <link>https://www.justzht.com/2026-12-5/</link>
-      <description>感恩节洛杉矶之旅，车辆维护，游戏与生活点滴。</description>
+      <description>感恩节洛杉矶之旅，车辆保养与二手交易计划。</description>
       <guid>https://www.justzht.com/2026-12-5/</guid>
     </item>
     <item>
       <title>2026.11.12</title>
       <link>https://www.justzht.com/2026-11-12/</link>
-      <description>手动挡宝马失灵，生活小插曲，年底假期不搬家。</description>
+      <description>E39故障，Expedition救急，年末不搬家，考虑卖车。</description>
       <guid>https://www.justzht.com/2026-11-12/</guid>
-    </item>
-    <item>
-      <title>2026.11.1</title>
-      <link>https://www.justzht.com/2026-11-1/</link>
-      <description>诉讼结束，游戏进展，湾区万圣节之旅。</description>
-      <guid>https://www.justzht.com/2026-11-1/</guid>
     </item>
     <item>
       <title>20261130的胡言乱语</title>
