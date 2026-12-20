@@ -98,19 +98,19 @@
     <item>
       <title>后疫情时代下美国 CS Master 申请纪实</title>
       <link>https://halfrost.com/halfrost_2021/</link>
-      <description>后疫情时代美国CS Master申请困难重重，本文详细分享申请经验与心得。</description>
+      <description>后疫情时代，美国CS硕士申请纪实，分享申请全过程与心得。</description>
       <guid>https://halfrost.com/halfrost_2021/</guid>
     </item>
     <item>
       <title>下一个五年计划起航 ！</title>
       <link>https://halfrost.com/halfrost_2020/</link>
-      <description>五年计划新征程，回顾2020疫情挑战与火神山、雷神山奇迹。</description>
+      <description>下一个五年计划起航 ！</description>
       <guid>https://halfrost.com/halfrost_2020/</guid>
     </item>
     <item>
       <title>面试中 LRU / LFU 的青铜与王者</title>
       <link>https://halfrost.com/lru_lfu_interview/</link>
-      <description>解析LRU/LFU缓存算法面试题，揭秘青铜与王者技巧。</description>
+      <description>LRU与LFU缓存算法面试技巧解析。</description>
       <guid>https://halfrost.com/lru_lfu_interview/</guid>
     </item>
     <item>
@@ -132,6 +132,12 @@
       <guid>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html</guid>
     </item>
     <item>
+      <title>一起震惊瘫坐</title>
+      <link>https://www.hecaitou.com/2026/12/slumping-in-shock-together.html</link>
+      <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
+      <guid>https://www.hecaitou.com/2026/12/slumping-in-shock-together.html</guid>
+    </item>
+    <item>
       <title>大叉车理论</title>
       <link>https://www.hecaitou.com/2026/12/the-great-forklift-theory.html</link>
       <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
@@ -142,12 +148,6 @@
       <link>https://www.hecaitou.com/2026/12/Merely Called Faye Wong.html</link>
       <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
       <guid>https://www.hecaitou.com/2026/12/Merely Called Faye Wong.html</guid>
-    </item>
-    <item>
-      <title>罗振宇：第 12 年</title>
-      <link>https://www.hecaitou.com/2026/12/luo-zhenyu-the-twelfth-year.html</link>
-      <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
-      <guid>https://www.hecaitou.com/2026/12/luo-zhenyu-the-twelfth-year.html</guid>
     </item>
     <item>
       <title>是微服务架构不香还是云不香？</title>
@@ -224,19 +224,19 @@
     <item>
       <title>BytePiece 1.0.0：通往高阶分词之路</title>
       <link>https://spaces.ac.cn/archives/12052</link>
-      <description>BytePiece 1.0.0版发布，引入高阶训练算法，迈向分词新里程。</description>
+      <description>BytePiece 1.0.0发布，引入高阶训练算法，开启分词新篇章。</description>
       <guid>https://spaces.ac.cn/archives/12052</guid>
     </item>
     <item>
       <title>Any-Gram：迈向任意阶的统计语言模型</title>
       <link>https://spaces.ac.cn/archives/12048</link>
-      <description>any-gram工具，任意阶统计语言模型训练神器。</description>
+      <description>any-gram：一工具，任意阶统计语言模型训练。</description>
       <guid>https://spaces.ac.cn/archives/12048</guid>
     </item>
     <item>
       <title>如何让GDN2更稳定一些？（三）</title>
       <link>https://spaces.ac.cn/archives/12045</link>
-      <description>探讨GDN2稳定性，提出直接参数化方案优化椭球投影方法。</description>
+      <description>探讨GDN2稳定性，提出参数化方案优化椭球修正。</description>
       <guid>https://spaces.ac.cn/archives/12045</guid>
     </item>
     <item>
@@ -278,55 +278,55 @@
     <item>
       <title>一代版本一代神</title>
       <link>https://www.gtdstudy.com/posts/2026-11-01-new-version-new-god/</link>
-      <description>AI短剧新版本崛起，草根逆袭成神。</description>
+      <description>AI短剧新潮流，剧本精彩引人入胜。</description>
       <guid>https://www.gtdstudy.com/posts/2026-11-01-new-version-new-god/</guid>
     </item>
     <item>
       <title>中秋与国庆</title>
       <link>https://www.gtdstudy.com/posts/2026-10-3-open-your-eye/</link>
-      <description>中秋国庆双节，思念故人，观影感悟。</description>
+      <description>中秋国庆双节，回忆与感悟交织。</description>
       <guid>https://www.gtdstudy.com/posts/2026-10-3-open-your-eye/</guid>
     </item>
     <item>
       <title>深呼吸</title>
       <link>https://www.gtdstudy.com/posts/2026-09-21-deep-breath/</link>
-      <description>Awesome-Jev 仓库星标破千，项目议题快速迭代。</description>
+      <description>Awesome-Jev 仓库星标破千，探索信息迭代速度。</description>
       <guid>https://www.gtdstudy.com/posts/2026-09-21-deep-breath/</guid>
     </item>
     <item>
       <title>人造神明。</title>
       <link>https://roriri.one/2026/12/18/artificial-deities/</link>
-      <description>LLM成为人造神明，引发职业变革与价值观反思。</description>
+      <description>LLM成人造神明，工程师职业受冲击，价值观左右AI发展。</description>
       <guid>https://roriri.one/2026/12/18/artificial-deities/</guid>
     </item>
     <item>
       <title>Axiom 设计系统</title>
       <link>https://roriri.one/2026/10/15/ax-design/</link>
-      <description>初代设计系统经典，新版本却失趣味。</description>
+      <description>初代设计系统趣味与专业并存，新版本却趋于保守。</description>
       <guid>https://roriri.one/2026/10/15/ax-design/</guid>
     </item>
     <item>
       <title>我吃到了那颗梦寐以求的小药丸</title>
       <link>https://roriri.one/2026/08/06/adhd-pills/</link>
-      <description>从求诊困难到获得治疗，ADHD患者的心路历程。</description>
+      <description>ADHD患者治疗之路充满波折，最终在异乡找到了理解和帮助。</description>
       <guid>https://roriri.one/2026/08/06/adhd-pills/</guid>
     </item>
     <item>
       <title>Fragments 0x0028</title>
       <link>https://lenciel.com/2026/12/fragments-0x0028/</link>
-      <description>苦难来临时，孤立与逃避成常态。</description>
+      <description>苦难降临，孤立无援，现实难面对。</description>
       <guid>https://lenciel.com/2026/12/fragments-0x0028/</guid>
     </item>
     <item>
       <title>断崖(3)</title>
       <link>https://lenciel.com/2026/12/the-cliff-3/</link>
-      <description>断崖式分手，潘卡尼指出其与自杀、谋杀等事件密切相关。</description>
+      <description>断崖式分手，后果严重，每年关联数十万悲剧。</description>
       <guid>https://lenciel.com/2026/12/the-cliff-3/</guid>
     </item>
     <item>
       <title>断崖(2)</title>
       <link>https://lenciel.com/2026/12/the-cliff-2/</link>
-      <description>参数调整后，系统仍难回升，需巨大位移绕开折叠区。</description>
+      <description>参数调整后，系统仍难恢复原状，需巨大反向位移绕开折叠区。</description>
       <guid>https://lenciel.com/2026/12/the-cliff-2/</guid>
     </item>
     <item>
@@ -440,7 +440,7 @@
     <item>
       <title>私家车年检周期与费用备忘录</title>
       <link>https://battlele.com/car-inspection-guide/</link>
-      <description>私家车年检周期费用全解析，新旧规则一目了然。</description>
+      <description>私家车年检周期与费用全解析，10年以内免检，11年起每年必检。</description>
       <guid>https://battlele.com/car-inspection-guide/</guid>
     </item>
     <item>
@@ -452,7 +452,7 @@
     <item>
       <title>十年五车：我的公路车进阶之路</title>
       <link>https://battlele.com/my-five-road-bikes/</link>
-      <description>十年骑行，五车相伴，见证公路车进阶之路。</description>
+      <description>十年骑行，五辆车见证成长，装备账单全记录。</description>
       <guid>https://battlele.com/my-five-road-bikes/</guid>
     </item>
     <item>
@@ -500,13 +500,13 @@
     <item>
       <title>2026.12.5</title>
       <link>https://www.justzht.com/2026-12-5/</link>
-      <description>感恩节洛杉矶游，E39电池修好，二手车辆待出。</description>
+      <description>感恩节洛杉矶游玩，修车换轮胎，准备出售二手。</description>
       <guid>https://www.justzht.com/2026-12-5/</guid>
     </item>
     <item>
       <title>2026.11.12</title>
       <link>https://www.justzht.com/2026-11-12/</link>
-      <description>E39失灵，Expedition救急，年末不搬家，考虑卖车。</description>
+      <description>手动挡宝马E39罢工，E39或成过去式。</description>
       <guid>https://www.justzht.com/2026-11-12/</guid>
     </item>
     <item>
