@@ -6,6 +6,12 @@
     <description>精选自 605 个中文博客 + GitHub 日榜</description>
     <language>zh-CN</language>
     <item>
+      <title>Observer家族新成员之CPU压力监测PressureObserver</title>
+      <link>https://www.zhangxinxu.com/wordpress/2026/12/cpu-pressure-observer/</link>
+      <description>09年华中科技大学毕业，现上海；腾讯阅文集团前端开发。专注web前端偏前领域，著有书籍《CSS世界》《CSS选择器世界》《CSS新世界》。</description>
+      <guid>https://www.zhangxinxu.com/wordpress/2026/12/cpu-pressure-observer/</guid>
+    </item>
+    <item>
       <title>查漏补缺，今日学习CacheStorage和navigator.storage</title>
       <link>https://www.zhangxinxu.com/wordpress/2026/12/cachestorage-navigator-storage/</link>
       <description>09年华中科技大学毕业，现上海；腾讯阅文集团前端开发。专注web前端偏前领域，著有书籍《CSS世界》《CSS选择器世界》《CSS新世界》。</description>
@@ -16,12 +22,6 @@
       <link>https://www.zhangxinxu.com/wordpress/2026/12/loading-lazy-video-audio/</link>
       <description>09年华中科技大学毕业，现上海；腾讯阅文集团前端开发。专注web前端偏前领域，著有书籍《CSS世界》《CSS选择器世界》《CSS新世界》。</description>
       <guid>https://www.zhangxinxu.com/wordpress/2026/12/loading-lazy-video-audio/</guid>
-    </item>
-    <item>
-      <title>第一次使用AI + Figma MCP开发网页小结</title>
-      <link>https://www.zhangxinxu.com/wordpress/2026/11/ai-figma-mcp/</link>
-      <description>09年华中科技大学毕业，现上海；腾讯阅文集团前端开发。专注web前端偏前领域，著有书籍《CSS世界》《CSS选择器世界》《CSS新世界》。</description>
-      <guid>https://www.zhangxinxu.com/wordpress/2026/11/ai-figma-mcp/</guid>
     </item>
     <item>
       <title>🪂 OpenAI Skydive 技术架构分析</title>
@@ -42,6 +42,12 @@
       <guid>https://supercodepower.com/codex-browser-use-harness</guid>
     </item>
     <item>
+      <title>面向 AI 设计：当代码不再只写给人看 - 肘子的 Swift 周报 #167</title>
+      <link>https://fatbobman.com/zh/weekly/issue-167/</link>
+      <description>创建这个博客的初衷是为了记录在学习过程中碰到的问题。随着读者的增多，现在也会有意识地写一些适合更多人阅读的文章。这里不仅是技术的备忘录，更是与作者世界沟通的桥梁。</description>
+      <guid>https://fatbobman.com/zh/weekly/issue-167/</guid>
+    </item>
+    <item>
       <title>当「全屏」不再受控：从业务视角重新审视模态管理</title>
       <link>https://fatbobman.com/zh/posts/rethinking-modal-management-from-a-business-perspective/</link>
       <description>创建这个博客的初衷是为了记录在学习过程中碰到的问题。随着读者的增多，现在也会有意识地写一些适合更多人阅读的文章。这里不仅是技术的备忘录，更是与作者世界沟通的桥梁。</description>
@@ -52,12 +58,6 @@
       <link>https://fatbobman.com/zh/weekly/issue-166/</link>
       <description>创建这个博客的初衷是为了记录在学习过程中碰到的问题。随着读者的增多，现在也会有意识地写一些适合更多人阅读的文章。这里不仅是技术的备忘录，更是与作者世界沟通的桥梁。</description>
       <guid>https://fatbobman.com/zh/weekly/issue-166/</guid>
-    </item>
-    <item>
-      <title>过去几个月，我在学习与开发中使用 AI Agent 的一点体会</title>
-      <link>https://fatbobman.com/zh/posts/learning-and-building-with-ai-agents/</link>
-      <description>创建这个博客的初衷是为了记录在学习过程中碰到的问题。随着读者的增多，现在也会有意识地写一些适合更多人阅读的文章。这里不仅是技术的备忘录，更是与作者世界沟通的桥梁。</description>
-      <guid>https://fatbobman.com/zh/posts/learning-and-building-with-ai-agents/</guid>
     </item>
     <item>
       <title>好用的拼豆工具推荐</title>
@@ -98,19 +98,19 @@
     <item>
       <title>后疫情时代下美国 CS Master 申请纪实</title>
       <link>https://halfrost.com/halfrost_2021/</link>
-      <description>后疫情时代，美国CS Master申请纪实，分享申请全过程与心得。</description>
+      <description>后疫情时代，美国CS Master申请纪实，分享申请全过程心得。</description>
       <guid>https://halfrost.com/halfrost_2021/</guid>
     </item>
     <item>
       <title>下一个五年计划起航 ！</title>
       <link>https://halfrost.com/halfrost_2020/</link>
-      <description>回顾2020，武汉抗疫，火神雷神山医院，共克时艰。</description>
+      <description>下一个五年计划启航，回顾2020年疫情与建设奇迹。</description>
       <guid>https://halfrost.com/halfrost_2020/</guid>
     </item>
     <item>
       <title>面试中 LRU / LFU 的青铜与王者</title>
       <link>https://halfrost.com/lru_lfu_interview/</link>
-      <description>深入解析LRU和LFU缓存算法，揭秘面试中的关键点。</description>
+      <description>解析LRU和LFU缓存算法，揭秘面试难题。</description>
       <guid>https://halfrost.com/lru_lfu_interview/</guid>
     </item>
     <item>
@@ -132,40 +132,22 @@
       <guid>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html</guid>
     </item>
     <item>
+      <title>我过手枯也有今天</title>
+      <link>https://www.hecaitou.com/2026/12/even-a-black-thumb-has-his-day.html</link>
+      <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
+      <guid>https://www.hecaitou.com/2026/12/even-a-black-thumb-has-his-day.html</guid>
+    </item>
+    <item>
+      <title>分享一下个人保暖方法</title>
+      <link>https://www.hecaitou.com/2026/12/my-personal-guide-to-staying-warm.html</link>
+      <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
+      <guid>https://www.hecaitou.com/2026/12/my-personal-guide-to-staying-warm.html</guid>
+    </item>
+    <item>
       <title>南方御冬神器</title>
       <link>https://www.hecaitou.com/2026/12/winter-lifesavers-for-the-south.html</link>
       <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
       <guid>https://www.hecaitou.com/2026/12/winter-lifesavers-for-the-south.html</guid>
-    </item>
-    <item>
-      <title>一起震惊瘫坐</title>
-      <link>https://www.hecaitou.com/2026/12/slumping-in-shock-together.html</link>
-      <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
-      <guid>https://www.hecaitou.com/2026/12/slumping-in-shock-together.html</guid>
-    </item>
-    <item>
-      <title>大叉车理论</title>
-      <link>https://www.hecaitou.com/2026/12/the-great-forklift-theory.html</link>
-      <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
-      <guid>https://www.hecaitou.com/2026/12/the-great-forklift-theory.html</guid>
-    </item>
-    <item>
-      <title>是微服务架构不香还是云不香？</title>
-      <link>https://coolshell.cn/articles/22422.html</link>
-      <description>骨灰级程序员。擅长领域：专注底层，C++，JAVA，UNIX/LINUX等。</description>
-      <guid>https://coolshell.cn/articles/22422.html</guid>
-    </item>
-    <item>
-      <title>我看ChatGPT: 为啥谷歌掉了千亿美金</title>
-      <link>https://coolshell.cn/articles/22398.html</link>
-      <description>骨灰级程序员。擅长领域：专注底层，C++，JAVA，UNIX/LINUX等。</description>
-      <guid>https://coolshell.cn/articles/22398.html</guid>
-    </item>
-    <item>
-      <title>聊聊 nostr 和 审查</title>
-      <link>https://coolshell.cn/articles/22367.html</link>
-      <description>骨灰级程序员。擅长领域：专注底层，C++，JAVA，UNIX/LINUX等。</description>
-      <guid>https://coolshell.cn/articles/22367.html</guid>
     </item>
     <item>
       <title>2016 年，我做过一次 AI 写代码创业</title>
@@ -186,22 +168,22 @@
       <guid>http://blog.youxu.info/2021/11/01/after-fire/</guid>
     </item>
     <item>
-      <title>最新微博：2026 年 12 月 18 日</title>
+      <title>最新微博：2026 年 12 月 22 日</title>
       <link>https://www.changhai.org/articles/miscellaneous/blog/202611.php#latest</link>
       <description>物理学博士，科普作家。复旦大学物理系 (本科)，哥伦比亚大学物理系 (博士)。爱好包括阅读、观影、音乐、相声、散步和远足。</description>
       <guid>https://www.changhai.org/articles/miscellaneous/blog/202611.php#latest</guid>
     </item>
     <item>
-      <title>Latest post on Threads：2026.12.17</title>
+      <title>长岛火车前窗景观</title>
+      <link>https://www.youtube.com/watch?v=aye7wucQ6dw</link>
+      <description>物理学博士，科普作家。复旦大学物理系 (本科)，哥伦比亚大学物理系 (博士)。爱好包括阅读、观影、音乐、相声、散步和远足。</description>
+      <guid>https://www.youtube.com/watch?v=aye7wucQ6dw</guid>
+    </item>
+    <item>
+      <title>Latest post on Threads：2026.12.21</title>
       <link>https://www.changhai.org/articles/miscellaneous/eblog/202609.php#latest</link>
       <description>物理学博士，科普作家。复旦大学物理系 (本科)，哥伦比亚大学物理系 (博士)。爱好包括阅读、观影、音乐、相声、散步和远足。</description>
       <guid>https://www.changhai.org/articles/miscellaneous/eblog/202609.php#latest</guid>
-    </item>
-    <item>
-      <title>二〇二六年中国散记</title>
-      <link>https://www.changhai.org/articles/miscellaneous/misc/2026_China.php</link>
-      <description>物理学博士，科普作家。复旦大学物理系 (本科)，哥伦比亚大学物理系 (博士)。爱好包括阅读、观影、音乐、相声、散步和远足。</description>
-      <guid>https://www.changhai.org/articles/miscellaneous/misc/2026_China.php</guid>
     </item>
     <item>
       <title>微信公号的加热 有没有用</title>
@@ -224,19 +206,19 @@
     <item>
       <title>BytePiece 1.0.0：通往高阶分词之路</title>
       <link>https://spaces.ac.cn/archives/12052</link>
-      <description>BytePiece 1.0.0版发布，引入高阶训练算法，迈向分词新里程碑。</description>
+      <description>BytePiece 1.0.0版发布，引入高阶训练算法，开启分词新篇章。</description>
       <guid>https://spaces.ac.cn/archives/12052</guid>
     </item>
     <item>
       <title>Any-Gram：迈向任意阶的统计语言模型</title>
       <link>https://spaces.ac.cn/archives/12048</link>
-      <description>推出任意阶统计语言模型工具Any-Gram，一训多用。</description>
+      <description>Any-Gram：迈向任意阶的统计语言模型</description>
       <guid>https://spaces.ac.cn/archives/12048</guid>
     </item>
     <item>
       <title>如何让GDN2更稳定一些？（三）</title>
       <link>https://spaces.ac.cn/archives/12045</link>
-      <description>探讨GDN2稳定性，提出参数化方案优化椭球修正法。</description>
+      <description>如何让GDN2更稳定一些？（三）</description>
       <guid>https://spaces.ac.cn/archives/12045</guid>
     </item>
     <item>
@@ -278,7 +260,7 @@
     <item>
       <title>一代版本一代神</title>
       <link>https://www.gtdstudy.com/posts/2026-11-01-new-version-new-god/</link>
-      <description>AI短剧崛起，剧本精彩，草根逆袭成神。</description>
+      <description>AI短剧新版本，草根逆袭成神。</description>
       <guid>https://www.gtdstudy.com/posts/2026-11-01-new-version-new-god/</guid>
     </item>
     <item>
@@ -290,26 +272,32 @@
     <item>
       <title>深呼吸</title>
       <link>https://www.gtdstudy.com/posts/2026-09-21-deep-breath/</link>
-      <description>一周内Awesome-Jev星标破千，项目方向迭代迅速。</description>
+      <description>一周内Awesome-Jev仓库星标破千，分享项目迭代与议题循环。</description>
       <guid>https://www.gtdstudy.com/posts/2026-09-21-deep-breath/</guid>
     </item>
     <item>
       <title>人造神明。</title>
       <link>https://roriri.one/2026/12/18/artificial-deities/</link>
-      <description>LLM成人造神明，工程师职业受冲击，价值观受左右。</description>
+      <description>LLM成为人造神明，引发职业变革与价值观反思。</description>
       <guid>https://roriri.one/2026/12/18/artificial-deities/</guid>
     </item>
     <item>
       <title>Axiom 设计系统</title>
       <link>https://roriri.one/2026/10/15/ax-design/</link>
-      <description>初代设计系统趣味与实用完美结合，新版本却渐失灵魂。</description>
+      <description>初代设计系统趣与美的平衡，新版本却走向沉沦。</description>
       <guid>https://roriri.one/2026/10/15/ax-design/</guid>
     </item>
     <item>
       <title>我吃到了那颗梦寐以求的小药丸</title>
       <link>https://roriri.one/2026/08/06/adhd-pills/</link>
-      <description>ADHD患者经历药物获取困境，最终在新的城市找到理解和支持。</description>
+      <description>患者历经波折，终获ADHD药物治疗。</description>
       <guid>https://roriri.one/2026/08/06/adhd-pills/</guid>
+    </item>
+    <item>
+      <title>Fragments 0x0029</title>
+      <link>https://lenciel.com/2026/12/fragments-0x0029/</link>
+      <description>关注饮食健康，为何不关注精神食粮？</description>
+      <guid>https://lenciel.com/2026/12/fragments-0x0029/</guid>
     </item>
     <item>
       <title>Fragments 0x0028</title>
@@ -320,14 +308,8 @@
     <item>
       <title>断崖(3)</title>
       <link>https://lenciel.com/2026/12/the-cliff-3/</link>
-      <description>断崖式分手，潘卡尼指出其严重后果：关联数十万自杀、谋杀事件。</description>
+      <description>断崖式分手，潘卡尼指出其与自杀、谋杀等事件密切相关。</description>
       <guid>https://lenciel.com/2026/12/the-cliff-3/</guid>
-    </item>
-    <item>
-      <title>断崖(2)</title>
-      <link>https://lenciel.com/2026/12/the-cliff-2/</link>
-      <description>参数回退无法逆转跌落，系统长期锁定低谷，需巨大反向位移绕开折叠区。</description>
-      <guid>https://lenciel.com/2026/12/the-cliff-2/</guid>
     </item>
     <item>
       <title>睡好觉；拉好屎</title>
@@ -440,19 +422,19 @@
     <item>
       <title>私家车年检周期与费用备忘录</title>
       <link>https://battlele.com/car-inspection-guide/</link>
-      <description>私家车年检周期与费用备忘，轻松了解新旧规则变化。</description>
+      <description>私家车年检周期与费用一目了然，2019年注册车辆为例，详述10年内免检规则及费用。</description>
       <guid>https://battlele.com/car-inspection-guide/</guid>
     </item>
     <item>
       <title>迟到两年的跨年碎片：2025 元旦上海小记</title>
       <link>https://battlele.com/2025-new-year-shanghai-trip/</link>
-      <description>元旦上海行，体验都市风情与跨年喜悦。</description>
+      <description>元旦上海行，跨年小记，回忆满满。</description>
       <guid>https://battlele.com/2025-new-year-shanghai-trip/</guid>
     </item>
     <item>
       <title>十年五车：我的公路车进阶之路</title>
       <link>https://battlele.com/my-five-road-bikes/</link>
-      <description>十年骑行，五辆车见证成长，揭秘装备账单与进阶之路。</description>
+      <description>十年骑行，五车相伴，见证公路车进阶之路。</description>
       <guid>https://battlele.com/my-five-road-bikes/</guid>
     </item>
     <item>
@@ -494,19 +476,19 @@
     <item>
       <title>2026.12.17</title>
       <link>https://www.justzht.com/2026-12-17/</link>
-      <description>车主分享四辆豪车，日常驾驶卡宴，周末与友共赏Point Lobos美景。</description>
+      <description>车主分享四辆豪车日常，卡宴成拉人首选。</description>
       <guid>https://www.justzht.com/2026-12-17/</guid>
     </item>
     <item>
       <title>2026.12.5</title>
       <link>https://www.justzht.com/2026-12-5/</link>
-      <description>感恩节洛杉矶游，修车换轮胎，二手市场计划，感冒中。</description>
+      <description>感恩节洛杉矶之旅，修车换胎，二手市场计划，感冒中。</description>
       <guid>https://www.justzht.com/2026-12-5/</guid>
     </item>
     <item>
       <title>2026.11.12</title>
       <link>https://www.justzht.com/2026-11-12/</link>
-      <description>手动挡宝马E39失灵，考虑结束两个月体验。</description>
+      <description>E39失灵，Expedition救急，年末不搬家，考虑卖车。</description>
       <guid>https://www.justzht.com/2026-11-12/</guid>
     </item>
     <item>
@@ -526,24 +508,6 @@
       <link>https://www.bboy.app/2026/11/16/%E6%B8%85%E7%90%86%E7%A3%81%E7%9B%98%E5%B7%B2%E6%BB%A1%E7%9A%84mysql/</link>
       <description>描述：一个分享个人见解、关注项目更新和技术文章的博客。</description>
       <guid>https://www.bboy.app/2026/11/16/%E6%B8%85%E7%90%86%E7%A3%81%E7%9B%98%E5%B7%B2%E6%BB%A1%E7%9A%84mysql/</guid>
-    </item>
-    <item>
-      <title>工具调用 Function Calling，让 Agent 真正能动手</title>
-      <link>https://iachieveall.com/posts/gong-ju-diao-yong-function-calling/</link>
-      <description>创作初衷：交流高质量技术，分享实战经验、面试指南，帮助阅读我的博客的人少走弯路，和技术同好共同探索。</description>
-      <guid>https://iachieveall.com/posts/gong-ju-diao-yong-function-calling/</guid>
-    </item>
-    <item>
-      <title>大模型是怎么工作的</title>
-      <link>https://iachieveall.com/posts/da-mo-xing-shi-zen-me-gong-zuo-de/</link>
-      <description>创作初衷：交流高质量技术，分享实战经验、面试指南，帮助阅读我的博客的人少走弯路，和技术同好共同探索。</description>
-      <guid>https://iachieveall.com/posts/da-mo-xing-shi-zen-me-gong-zuo-de/</guid>
-    </item>
-    <item>
-      <title>从零跑通一个 Agent</title>
-      <link>https://iachieveall.com/posts/cong-ling-pao-tong-yi-ge-agent/</link>
-      <description>创作初衷：交流高质量技术，分享实战经验、面试指南，帮助阅读我的博客的人少走弯路，和技术同好共同探索。</description>
-      <guid>https://iachieveall.com/posts/cong-ling-pao-tong-yi-ge-agent/</guid>
     </item>
   </channel>
 </rss>
