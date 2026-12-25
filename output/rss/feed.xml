@@ -98,7 +98,7 @@
     <item>
       <title>后疫情时代下美国 CS Master 申请纪实</title>
       <link>https://halfrost.com/halfrost_2021/</link>
-      <description>后疫情时代，美国CS硕士申请纪实，留学生面临多重挑战。</description>
+      <description>后疫情时代，美国CS Master申请路漫漫，本文揭秘申请全过程。</description>
       <guid>https://halfrost.com/halfrost_2021/</guid>
     </item>
     <item>
@@ -110,8 +110,14 @@
     <item>
       <title>面试中 LRU / LFU 的青铜与王者</title>
       <link>https://halfrost.com/lru_lfu_interview/</link>
-      <description>揭秘LRU/LFU缓存淘汰算法面试技巧。</description>
+      <description>深入解析LRU/LFU缓存淘汰算法，面试必备！</description>
       <guid>https://halfrost.com/lru_lfu_interview/</guid>
+    </item>
+    <item>
+      <title>科技爱好者周刊（第 425 期）：数学末日</title>
+      <link>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html</link>
+      <description>对我来说，博客首先是一种知识管理工具，其次才是传播工具。我的技术文章，主要用来整理我还不懂的知识。我只写那些我还没有完全掌握的东西，那些我精通的东西，往往没有动力写。炫耀从来不是我的动机，好奇才是。</description>
+      <guid>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html</guid>
     </item>
     <item>
       <title>科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome</title>
@@ -126,10 +132,10 @@
       <guid>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html</guid>
     </item>
     <item>
-      <title>科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI</title>
-      <link>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html</link>
-      <description>对我来说，博客首先是一种知识管理工具，其次才是传播工具。我的技术文章，主要用来整理我还不懂的知识。我只写那些我还没有完全掌握的东西，那些我精通的东西，往往没有动力写。炫耀从来不是我的动机，好奇才是。</description>
-      <guid>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html</guid>
+      <title>必要的浅薄</title>
+      <link>https://www.hecaitou.com/2026/12/necessary-shallowness.html</link>
+      <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
+      <guid>https://www.hecaitou.com/2026/12/necessary-shallowness.html</guid>
     </item>
     <item>
       <title>那个死硬老白男走了</title>
@@ -142,30 +148,6 @@
       <link>https://www.hecaitou.com/2026/12/even-a-black-thumb-has-his-day.html</link>
       <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
       <guid>https://www.hecaitou.com/2026/12/even-a-black-thumb-has-his-day.html</guid>
-    </item>
-    <item>
-      <title>分享一下个人保暖方法</title>
-      <link>https://www.hecaitou.com/2026/12/my-personal-guide-to-staying-warm.html</link>
-      <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
-      <guid>https://www.hecaitou.com/2026/12/my-personal-guide-to-staying-warm.html</guid>
-    </item>
-    <item>
-      <title>是微服务架构不香还是云不香？</title>
-      <link>https://coolshell.cn/articles/22422.html</link>
-      <description>骨灰级程序员。擅长领域：专注底层，C++，JAVA，UNIX/LINUX等。</description>
-      <guid>https://coolshell.cn/articles/22422.html</guid>
-    </item>
-    <item>
-      <title>我看ChatGPT: 为啥谷歌掉了千亿美金</title>
-      <link>https://coolshell.cn/articles/22398.html</link>
-      <description>骨灰级程序员。擅长领域：专注底层，C++，JAVA，UNIX/LINUX等。</description>
-      <guid>https://coolshell.cn/articles/22398.html</guid>
-    </item>
-    <item>
-      <title>聊聊 nostr 和 审查</title>
-      <link>https://coolshell.cn/articles/22367.html</link>
-      <description>骨灰级程序员。擅长领域：专注底层，C++，JAVA，UNIX/LINUX等。</description>
-      <guid>https://coolshell.cn/articles/22367.html</guid>
     </item>
     <item>
       <title>2016 年，我做过一次 AI 写代码创业</title>
@@ -186,7 +168,7 @@
       <guid>http://blog.youxu.info/2021/11/01/after-fire/</guid>
     </item>
     <item>
-      <title>最新微博：2026 年 12 月 23 日</title>
+      <title>最新微博：2026 年 12 月 24 日</title>
       <link>https://www.changhai.org/articles/miscellaneous/blog/202611.php#latest</link>
       <description>物理学博士，科普作家。复旦大学物理系 (本科)，哥伦比亚大学物理系 (博士)。爱好包括阅读、观影、音乐、相声、散步和远足。</description>
       <guid>https://www.changhai.org/articles/miscellaneous/blog/202611.php#latest</guid>
@@ -204,6 +186,12 @@
       <guid>https://www.changhai.org/articles/miscellaneous/eblog/202609.php#latest</guid>
     </item>
     <item>
+      <title>你讨厌AI味的文章吗？为什么？</title>
+      <link>http://weiwuhui.com/11144.html</link>
+      <description>魏老师执教于上海交通大学媒体与传播学院，天奇创投基金管理合伙人。媒体行业的思考和见解，尽在魏老师。</description>
+      <guid>http://weiwuhui.com/11144.html</guid>
+    </item>
+    <item>
       <title>微信公号的加热 有没有用</title>
       <link>http://weiwuhui.com/11140.html</link>
       <description>魏老师执教于上海交通大学媒体与传播学院，天奇创投基金管理合伙人。媒体行业的思考和见解，尽在魏老师。</description>
@@ -216,12 +204,6 @@
       <guid>http://weiwuhui.com/11136.html</guid>
     </item>
     <item>
-      <title>黄仁勋会不会回归 如奥特曼故事？</title>
-      <link>http://weiwuhui.com/11122.html</link>
-      <description>魏老师执教于上海交通大学媒体与传播学院，天奇创投基金管理合伙人。媒体行业的思考和见解，尽在魏老师。</description>
-      <guid>http://weiwuhui.com/11122.html</guid>
-    </item>
-    <item>
       <title>BytePiece 1.0.0：通往高阶分词之路</title>
       <link>https://spaces.ac.cn/archives/12052</link>
       <description>BytePiece 1.0.0版发布，引入高阶训练算法，开启分词新篇章。</description>
@@ -230,13 +212,13 @@
     <item>
       <title>Any-Gram：迈向任意阶的统计语言模型</title>
       <link>https://spaces.ac.cn/archives/12048</link>
-      <description>any-gram：一工具，训练任意阶统计语言模型，一用多用。</description>
+      <description>any-gram工具，训练任意阶统计语言模型。</description>
       <guid>https://spaces.ac.cn/archives/12048</guid>
     </item>
     <item>
       <title>如何让GDN2更稳定一些？（三）</title>
       <link>https://spaces.ac.cn/archives/12045</link>
-      <description>探讨GDN2稳定性，提出直接参数化方案优化。</description>
+      <description>探讨GDN2稳定性，优化参数化方法，提升椭球内参数化自然度。</description>
       <guid>https://spaces.ac.cn/archives/12045</guid>
     </item>
     <item>
@@ -278,55 +260,55 @@
     <item>
       <title>一代版本一代神</title>
       <link>https://www.gtdstudy.com/posts/2026-11-01-new-version-new-god/</link>
-      <description>AI短剧新潮流，草根逆袭成神记。</description>
+      <description>AI短剧崛起，剧本精彩，草根逆袭成神。</description>
       <guid>https://www.gtdstudy.com/posts/2026-11-01-new-version-new-god/</guid>
     </item>
     <item>
       <title>中秋与国庆</title>
       <link>https://www.gtdstudy.com/posts/2026-10-3-open-your-eye/</link>
-      <description>中秋国庆之际，回忆与家人共度的快乐时光，观影《欢迎来龙餐馆》，感受战争的残酷与人性的光辉。</description>
+      <description>中秋国庆双节，回忆与电影分享。</description>
       <guid>https://www.gtdstudy.com/posts/2026-10-3-open-your-eye/</guid>
     </item>
     <item>
       <title>深呼吸</title>
       <link>https://www.gtdstudy.com/posts/2026-09-21-deep-breath/</link>
-      <description>一周内Awesome-Jev仓库星标破千，分享项目迭代与议题变化。</description>
+      <description>一周内，Awesome-Jev 仓库星标破千，分享项目方向变化及Jev议题循环。</description>
       <guid>https://www.gtdstudy.com/posts/2026-09-21-deep-breath/</guid>
     </item>
     <item>
       <title>人造神明。</title>
       <link>https://roriri.one/2026/12/18/artificial-deities/</link>
-      <description>LLM成人造神明，引发智力劳动取代担忧。</description>
+      <description>LLM成为人造神明，引发对智力劳动取代的思考。</description>
       <guid>https://roriri.one/2026/12/18/artificial-deities/</guid>
     </item>
     <item>
       <title>Axiom 设计系统</title>
       <link>https://roriri.one/2026/10/15/ax-design/</link>
-      <description>初代设计系统经典，新版本创新不足。</description>
+      <description>初代设计系统趣味与实用并重，新版本却流于表面。</description>
       <guid>https://roriri.one/2026/10/15/ax-design/</guid>
     </item>
     <item>
       <title>我吃到了那颗梦寐以求的小药丸</title>
       <link>https://roriri.one/2026/08/06/adhd-pills/</link>
-      <description>从求诊困境到获得治疗，ADHD患者的心路历程。</description>
+      <description>经历波折后，终于获得ADHD治疗药物。</description>
       <guid>https://roriri.one/2026/08/06/adhd-pills/</guid>
     </item>
     <item>
       <title>Fragments 0x002a</title>
       <link>https://lenciel.com/2026/12/fragments-0x002a/</link>
-      <description>洞见未来：从工具制造者到被工具塑造。</description>
+      <description>洞见未来，工具塑造人。</description>
       <guid>https://lenciel.com/2026/12/fragments-0x002a/</guid>
     </item>
     <item>
       <title>Fragments 0x0029</title>
       <link>https://lenciel.com/2026/12/fragments-0x0029/</link>
-      <description>关注饮食健康，同样应关注精神食粮。</description>
+      <description>关注饮食健康，也应关注精神食粮。</description>
       <guid>https://lenciel.com/2026/12/fragments-0x0029/</guid>
     </item>
     <item>
       <title>Fragments 0x0028</title>
       <link>https://lenciel.com/2026/12/fragments-0x0028/</link>
-      <description>苦难来袭，孤立无援，现实残酷。</description>
+      <description>苦难来临时，孤立与无助常伴随。</description>
       <guid>https://lenciel.com/2026/12/fragments-0x0028/</guid>
     </item>
     <item>
@@ -446,7 +428,7 @@
     <item>
       <title>迟到两年的跨年碎片：2025 元旦上海小记</title>
       <link>https://battlele.com/2025-new-year-shanghai-trip/</link>
-      <description>元旦上海行，跨年体验与城市魅力。</description>
+      <description>元旦上海行，跨年碎片回忆录。</description>
       <guid>https://battlele.com/2025-new-year-shanghai-trip/</guid>
     </item>
     <item>
@@ -494,19 +476,19 @@
     <item>
       <title>2026.12.17</title>
       <link>https://www.justzht.com/2026-12-17/</link>
-      <description>车主拥有四辆豪车，卡宴成为日常代步首选。</description>
+      <description>车主拥有四辆豪车，日常驾驶卡宴，计划卖掉Expedition和525i。</description>
       <guid>https://www.justzht.com/2026-12-17/</guid>
     </item>
     <item>
       <title>2026.12.5</title>
       <link>https://www.justzht.com/2026-12-5/</link>
-      <description>感恩节洛杉矶游玩，修车换轮胎，准备二手车交易。</description>
+      <description>感恩节洛杉矶游，修车换轮胎，二手市场准备出车。</description>
       <guid>https://www.justzht.com/2026-12-5/</guid>
     </item>
     <item>
       <title>2026.11.12</title>
       <link>https://www.justzht.com/2026-11-12/</link>
-      <description>手动挡宝马失灵，年末假期将至，生活小感悟。</description>
+      <description>手动挡宝马E39失灵，作者考虑结束两个月体验。</description>
       <guid>https://www.justzht.com/2026-11-12/</guid>
     </item>
     <item>
@@ -526,6 +508,24 @@
       <link>https://www.bboy.app/2026/11/16/%E6%B8%85%E7%90%86%E7%A3%81%E7%9B%98%E5%B7%B2%E6%BB%A1%E7%9A%84mysql/</link>
       <description>描述：一个分享个人见解、关注项目更新和技术文章的博客。</description>
       <guid>https://www.bboy.app/2026/11/16/%E6%B8%85%E7%90%86%E7%A3%81%E7%9B%98%E5%B7%B2%E6%BB%A1%E7%9A%84mysql/</guid>
+    </item>
+    <item>
+      <title>工具调用 Function Calling，让 Agent 真正能动手</title>
+      <link>https://iachieveall.com/posts/gong-ju-diao-yong-function-calling/</link>
+      <description>创作初衷：交流高质量技术，分享实战经验、面试指南，帮助阅读我的博客的人少走弯路，和技术同好共同探索。</description>
+      <guid>https://iachieveall.com/posts/gong-ju-diao-yong-function-calling/</guid>
+    </item>
+    <item>
+      <title>大模型是怎么工作的</title>
+      <link>https://iachieveall.com/posts/da-mo-xing-shi-zen-me-gong-zuo-de/</link>
+      <description>创作初衷：交流高质量技术，分享实战经验、面试指南，帮助阅读我的博客的人少走弯路，和技术同好共同探索。</description>
+      <guid>https://iachieveall.com/posts/da-mo-xing-shi-zen-me-gong-zuo-de/</guid>
+    </item>
+    <item>
+      <title>从零跑通一个 Agent</title>
+      <link>https://iachieveall.com/posts/cong-ling-pao-tong-yi-ge-agent/</link>
+      <description>创作初衷：交流高质量技术，分享实战经验、面试指南，帮助阅读我的博客的人少走弯路，和技术同好共同探索。</description>
+      <guid>https://iachieveall.com/posts/cong-ling-pao-tong-yi-ge-agent/</guid>
     </item>
   </channel>
 </rss>
