@@ -98,19 +98,19 @@
     <item>
       <title>后疫情时代下美国 CS Master 申请纪实</title>
       <link>https://halfrost.com/halfrost_2021/</link>
-      <description>后疫情时代美国CS Master申请难上加难，本文分享申请心得。</description>
+      <description>后疫情时代美国CS硕士申请，留学生面临多重挑战。</description>
       <guid>https://halfrost.com/halfrost_2021/</guid>
     </item>
     <item>
       <title>下一个五年计划起航 ！</title>
       <link>https://halfrost.com/halfrost_2020/</link>
-      <description>回顾2020，展望未来五年计划，共筑美好未来。</description>
+      <description>回顾2020，展望未来五年，共抗疫情，共筑希望。</description>
       <guid>https://halfrost.com/halfrost_2020/</guid>
     </item>
     <item>
       <title>面试中 LRU / LFU 的青铜与王者</title>
       <link>https://halfrost.com/lru_lfu_interview/</link>
-      <description>LRU/LFU缓存淘汰算法面试技巧解析。</description>
+      <description>剖析LRU/LFU缓存淘汰算法，揭秘面试难题背后的原理。</description>
       <guid>https://halfrost.com/lru_lfu_interview/</guid>
     </item>
     <item>
@@ -186,16 +186,16 @@
       <guid>http://blog.youxu.info/2021/11/01/after-fire/</guid>
     </item>
     <item>
+      <title>最新微博：2026 年 12 月 29 日</title>
+      <link>https://www.changhai.org/articles/miscellaneous/blog/202611.php#latest</link>
+      <description>物理学博士，科普作家。复旦大学物理系 (本科)，哥伦比亚大学物理系 (博士)。爱好包括阅读、观影、音乐、相声、散步和远足。</description>
+      <guid>https://www.changhai.org/articles/miscellaneous/blog/202611.php#latest</guid>
+    </item>
+    <item>
       <title>电子书《数字世界回忆录》已出新版且正在促销</title>
       <link>https://www.changhai.org/articles/introduction/ebooks.php</link>
       <description>物理学博士，科普作家。复旦大学物理系 (本科)，哥伦比亚大学物理系 (博士)。爱好包括阅读、观影、音乐、相声、散步和远足。</description>
       <guid>https://www.changhai.org/articles/introduction/ebooks.php</guid>
-    </item>
-    <item>
-      <title>最新微博：2026 年 12 月 26 日</title>
-      <link>https://www.changhai.org/articles/miscellaneous/blog/202611.php#latest</link>
-      <description>物理学博士，科普作家。复旦大学物理系 (本科)，哥伦比亚大学物理系 (博士)。爱好包括阅读、观影、音乐、相声、散步和远足。</description>
-      <guid>https://www.changhai.org/articles/miscellaneous/blog/202611.php#latest</guid>
     </item>
     <item>
       <title>Latest post on Threads：2026.12.26</title>
@@ -224,19 +224,19 @@
     <item>
       <title>BytePiece 1.0.0：通往高阶分词之路</title>
       <link>https://spaces.ac.cn/archives/12052</link>
-      <description>BytePiece 1.0.0版发布，引入高阶分词算法，开启新篇章。</description>
+      <description>BytePiece 1.0.0版发布，引入高阶训练算法，开启分词新篇章。</description>
       <guid>https://spaces.ac.cn/archives/12052</guid>
     </item>
     <item>
       <title>Any-Gram：迈向任意阶的统计语言模型</title>
       <link>https://spaces.ac.cn/archives/12048</link>
-      <description>any-gram：一工具，任意阶统计语言模型训练。</description>
+      <description>any-gram工具，任意阶统计语言模型训练利器。</description>
       <guid>https://spaces.ac.cn/archives/12048</guid>
     </item>
     <item>
       <title>如何让GDN2更稳定一些？（三）</title>
       <link>https://spaces.ac.cn/archives/12045</link>
-      <description>探讨GDN2稳定性，提出直接参数化方案优化。</description>
+      <description>探讨GDN2稳定性，提出椭球内参数化方案优化修正步骤。</description>
       <guid>https://spaces.ac.cn/archives/12045</guid>
     </item>
     <item>
@@ -278,19 +278,19 @@
     <item>
       <title>一代版本一代神</title>
       <link>https://www.gtdstudy.com/posts/2026-11-01-new-version-new-god/</link>
-      <description>AI短剧风头劲，剧本精彩引关注。</description>
+      <description>AI短剧新版本，草根逆袭成神。</description>
       <guid>https://www.gtdstudy.com/posts/2026-11-01-new-version-new-god/</guid>
     </item>
     <item>
       <title>中秋与国庆</title>
       <link>https://www.gtdstudy.com/posts/2026-10-3-open-your-eye/</link>
-      <description>中秋国庆双节，思念家乡与亲人，观影《欢迎来龙餐馆》，感受战争与人性。</description>
+      <description>中秋国庆双节，回忆与电影交织。</description>
       <guid>https://www.gtdstudy.com/posts/2026-10-3-open-your-eye/</guid>
     </item>
     <item>
       <title>深呼吸</title>
       <link>https://www.gtdstudy.com/posts/2026-09-21-deep-breath/</link>
-      <description>一周内Github仓库星标破千，分享研究收获。</description>
+      <description>一周内Awesome-Jev仓库星标破千，项目活跃，探索速度惊人。</description>
       <guid>https://www.gtdstudy.com/posts/2026-09-21-deep-breath/</guid>
     </item>
     <item>
@@ -302,19 +302,19 @@
     <item>
       <title>Axiom 设计系统</title>
       <link>https://roriri.one/2026/10/15/ax-design/</link>
-      <description>初代设计系统经典，新版本需回归初心。</description>
+      <description>初代设计系统经典，新版本却失趣味。</description>
       <guid>https://roriri.one/2026/10/15/ax-design/</guid>
     </item>
     <item>
       <title>我吃到了那颗梦寐以求的小药丸</title>
       <link>https://roriri.one/2026/08/06/adhd-pills/</link>
-      <description>患者经历繁琐流程后，终于获得ADHD治疗药物。</description>
+      <description>历经波折，我终于吃到了治疗ADHD的药物。</description>
       <guid>https://roriri.one/2026/08/06/adhd-pills/</guid>
     </item>
     <item>
       <title>Fragments 0x002B</title>
       <link>https://lenciel.com/2026/12/fragments-0x002b/</link>
-      <description>AI时代，预测未来，非低价模型与移植游戏。</description>
+      <description>AI时代，新事物横空出世，非模型公司低价产品或移植游戏。</description>
       <guid>https://lenciel.com/2026/12/fragments-0x002b/</guid>
     </item>
     <item>
@@ -326,7 +326,7 @@
     <item>
       <title>Fragments 0x002A</title>
       <link>https://lenciel.com/2026/12/fragments-0x002a/</link>
-      <description>洞见未来，从工具制造者到被塑造。</description>
+      <description>洞见未来，工具塑造人类。</description>
       <guid>https://lenciel.com/2026/12/fragments-0x002a/</guid>
     </item>
     <item>
@@ -440,19 +440,19 @@
     <item>
       <title>2026 好物分享</title>
       <link>https://battlele.com/2026-buy/</link>
-      <description>2026年好物分享，从戒指到配件，生活品质提升。</description>
+      <description>2026年好物分享，从戒指到袜子，实用好物盘点。</description>
       <guid>https://battlele.com/2026-buy/</guid>
     </item>
     <item>
       <title>2026 年度总结</title>
       <link>https://battlele.com/2026-review/</link>
-      <description>一月手搓戒指，二月减肥断食，三月相机交易。</description>
+      <description>一月新戒指，二月银牌挂脖，三月相机出手，生活节奏紧凑。</description>
       <guid>https://battlele.com/2026-review/</guid>
     </item>
     <item>
       <title>2026 观影记录（五分满分）</title>
       <link>https://battlele.com/2026-watchlist/</link>
-      <description>新年观影，评分五星的《寻秦记》与《胆大党第二季》成亮点。</description>
+      <description>《寻秦记》电影五星好评，古天乐老态尽显，剧情紧凑。</description>
       <guid>https://battlele.com/2026-watchlist/</guid>
     </item>
     <item>
@@ -494,19 +494,19 @@
     <item>
       <title>2026.12.17</title>
       <link>https://www.justzht.com/2026-12-17/</link>
-      <description>车主拥有四辆豪车，卡宴成日常代步首选。</description>
+      <description>车主拥有四辆豪车，日常以卡宴为主，计划卖掉两辆。</description>
       <guid>https://www.justzht.com/2026-12-17/</guid>
     </item>
     <item>
       <title>2026.12.5</title>
       <link>https://www.justzht.com/2026-12-5/</link>
-      <description>感恩节洛杉矶游玩，修车换胎，二手市场准备出车。</description>
+      <description>感恩节洛杉矶游，修车换轮胎，二手市场计划，感冒中。</description>
       <guid>https://www.justzht.com/2026-12-5/</guid>
     </item>
     <item>
       <title>2026.11.12</title>
       <link>https://www.justzht.com/2026-11-12/</link>
-      <description>手动挡宝马E39失灵，考虑结束两个月体验课。</description>
+      <description>E39失灵，Expedition救急，年末不搬家，萌生卖车想法。</description>
       <guid>https://www.justzht.com/2026-11-12/</guid>
     </item>
     <item>
@@ -526,24 +526,6 @@
       <link>https://www.bboy.app/2026/11/16/%E6%B8%85%E7%90%86%E7%A3%81%E7%9B%98%E5%B7%B2%E6%BB%A1%E7%9A%84mysql/</link>
       <description>描述：一个分享个人见解、关注项目更新和技术文章的博客。</description>
       <guid>https://www.bboy.app/2026/11/16/%E6%B8%85%E7%90%86%E7%A3%81%E7%9B%98%E5%B7%B2%E6%BB%A1%E7%9A%84mysql/</guid>
-    </item>
-    <item>
-      <title>工具调用 Function Calling，让 Agent 真正能动手</title>
-      <link>https://iachieveall.com/posts/gong-ju-diao-yong-function-calling/</link>
-      <description>创作初衷：交流高质量技术，分享实战经验、面试指南，帮助阅读我的博客的人少走弯路，和技术同好共同探索。</description>
-      <guid>https://iachieveall.com/posts/gong-ju-diao-yong-function-calling/</guid>
-    </item>
-    <item>
-      <title>大模型是怎么工作的</title>
-      <link>https://iachieveall.com/posts/da-mo-xing-shi-zen-me-gong-zuo-de/</link>
-      <description>创作初衷：交流高质量技术，分享实战经验、面试指南，帮助阅读我的博客的人少走弯路，和技术同好共同探索。</description>
-      <guid>https://iachieveall.com/posts/da-mo-xing-shi-zen-me-gong-zuo-de/</guid>
-    </item>
-    <item>
-      <title>从零跑通一个 Agent</title>
-      <link>https://iachieveall.com/posts/cong-ling-pao-tong-yi-ge-agent/</link>
-      <description>创作初衷：交流高质量技术，分享实战经验、面试指南，帮助阅读我的博客的人少走弯路，和技术同好共同探索。</description>
-      <guid>https://iachieveall.com/posts/cong-ling-pao-tong-yi-ge-agent/</guid>
     </item>
   </channel>
 </rss>
