@@ -98,19 +98,19 @@
     <item>
       <title>后疫情时代下美国 CS Master 申请纪实</title>
       <link>https://halfrost.com/halfrost_2021/</link>
-      <description>后疫情时代，美国CS硕士申请路漫漫，本文分享申请心得与困难。</description>
+      <description>后疫情时代，美国CS Master申请路途坎坷，本文揭秘申请全过程。</description>
       <guid>https://halfrost.com/halfrost_2021/</guid>
     </item>
     <item>
       <title>下一个五年计划起航 ！</title>
       <link>https://halfrost.com/halfrost_2020/</link>
-      <description>下一个五年计划起航，回顾2020疫情下的武汉与火神山、雷神山建设。</description>
+      <description>回顾2020，武汉抗疫，火神山雷神山奇迹诞生。</description>
       <guid>https://halfrost.com/halfrost_2020/</guid>
     </item>
     <item>
       <title>面试中 LRU / LFU 的青铜与王者</title>
       <link>https://halfrost.com/lru_lfu_interview/</link>
-      <description>面试LRU/LFU算法，掌握基础与进阶技巧。</description>
+      <description>剖析面试高频算法题LRU和LFU，解锁缓存淘汰算法奥秘。</description>
       <guid>https://halfrost.com/lru_lfu_interview/</guid>
     </item>
     <item>
@@ -132,6 +132,12 @@
       <guid>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html</guid>
     </item>
     <item>
+      <title>我们 2027 见</title>
+      <link>https://www.hecaitou.com/2026/12/see-you-in-2027.html</link>
+      <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
+      <guid>https://www.hecaitou.com/2026/12/see-you-in-2027.html</guid>
+    </item>
+    <item>
       <title>漫长的 2026 年</title>
       <link>https://www.hecaitou.com/2026/12/the-long-year-of-2026.html</link>
       <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
@@ -142,30 +148,6 @@
       <link>https://www.hecaitou.com/2026/12/a-guide-to-used-cd-bin-diving.html</link>
       <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
       <guid>https://www.hecaitou.com/2026/12/a-guide-to-used-cd-bin-diving.html</guid>
-    </item>
-    <item>
-      <title>顺着车多说几句</title>
-      <link>https://www.hecaitou.com/2026/12/more-thoughts-on-cars.html</link>
-      <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
-      <guid>https://www.hecaitou.com/2026/12/more-thoughts-on-cars.html</guid>
-    </item>
-    <item>
-      <title>是微服务架构不香还是云不香？</title>
-      <link>https://coolshell.cn/articles/22422.html</link>
-      <description>骨灰级程序员。擅长领域：专注底层，C++，JAVA，UNIX/LINUX等。</description>
-      <guid>https://coolshell.cn/articles/22422.html</guid>
-    </item>
-    <item>
-      <title>我看ChatGPT: 为啥谷歌掉了千亿美金</title>
-      <link>https://coolshell.cn/articles/22398.html</link>
-      <description>骨灰级程序员。擅长领域：专注底层，C++，JAVA，UNIX/LINUX等。</description>
-      <guid>https://coolshell.cn/articles/22398.html</guid>
-    </item>
-    <item>
-      <title>聊聊 nostr 和 审查</title>
-      <link>https://coolshell.cn/articles/22367.html</link>
-      <description>骨灰级程序员。擅长领域：专注底层，C++，JAVA，UNIX/LINUX等。</description>
-      <guid>https://coolshell.cn/articles/22367.html</guid>
     </item>
     <item>
       <title>2016 年，我做过一次 AI 写代码创业</title>
@@ -186,10 +168,16 @@
       <guid>http://blog.youxu.info/2021/11/01/after-fire/</guid>
     </item>
     <item>
-      <title>最新微博：2026 年 12 月 29 日</title>
-      <link>https://www.changhai.org/articles/miscellaneous/blog/202611.php#latest</link>
+      <title>最新微博：2027 年 1 月 1 日</title>
+      <link>https://www.changhai.org/articles/miscellaneous/blog/202701.php#latest</link>
       <description>物理学博士，科普作家。复旦大学物理系 (本科)，哥伦比亚大学物理系 (博士)。爱好包括阅读、观影、音乐、相声、散步和远足。</description>
-      <guid>https://www.changhai.org/articles/miscellaneous/blog/202611.php#latest</guid>
+      <guid>https://www.changhai.org/articles/miscellaneous/blog/202701.php#latest</guid>
+    </item>
+    <item>
+      <title>Latest post on Threads：2027.01.01</title>
+      <link>https://www.changhai.org/articles/miscellaneous/eblog/2027.php#latest</link>
+      <description>物理学博士，科普作家。复旦大学物理系 (本科)，哥伦比亚大学物理系 (博士)。爱好包括阅读、观影、音乐、相声、散步和远足。</description>
+      <guid>https://www.changhai.org/articles/miscellaneous/eblog/2027.php#latest</guid>
     </item>
     <item>
       <title>电子书《数字世界回忆录》已出新版且正在促销</title>
@@ -198,10 +186,10 @@
       <guid>https://www.changhai.org/articles/introduction/ebooks.php</guid>
     </item>
     <item>
-      <title>Latest post on Threads：2026.12.26</title>
-      <link>https://www.changhai.org/articles/miscellaneous/eblog/202609.php#latest</link>
-      <description>物理学博士，科普作家。复旦大学物理系 (本科)，哥伦比亚大学物理系 (博士)。爱好包括阅读、观影、音乐、相声、散步和远足。</description>
-      <guid>https://www.changhai.org/articles/miscellaneous/eblog/202609.php#latest</guid>
+      <title>不要让AI替你干活 而是和它一起干活</title>
+      <link>http://weiwuhui.com/11151.html</link>
+      <description>魏老师执教于上海交通大学媒体与传播学院，天奇创投基金管理合伙人。媒体行业的思考和见解，尽在魏老师。</description>
+      <guid>http://weiwuhui.com/11151.html</guid>
     </item>
     <item>
       <title>我从来没看完过罗振宇的跨年演讲</title>
@@ -216,28 +204,22 @@
       <guid>http://weiwuhui.com/11147.html</guid>
     </item>
     <item>
-      <title>你讨厌AI味的文章吗？为什么？</title>
-      <link>http://weiwuhui.com/11144.html</link>
-      <description>魏老师执教于上海交通大学媒体与传播学院，天奇创投基金管理合伙人。媒体行业的思考和见解，尽在魏老师。</description>
-      <guid>http://weiwuhui.com/11144.html</guid>
+      <title>谈谈Any-Gram的重构和拓展</title>
+      <link>https://spaces.ac.cn/archives/12054</link>
+      <description>Any-Gram重构升级至0.2.0，优化Tokenizer训练算法。</description>
+      <guid>https://spaces.ac.cn/archives/12054</guid>
     </item>
     <item>
       <title>BytePiece 1.0.0：通往高阶分词之路</title>
       <link>https://spaces.ac.cn/archives/12052</link>
-      <description>BytePiece 1.0.0版发布，引入高阶训练算法，开启分词新篇章。</description>
+      <description>BytePiece 1.0.0版发布，引入高阶训练算法，迈向分词新里程碑。</description>
       <guid>https://spaces.ac.cn/archives/12052</guid>
     </item>
     <item>
       <title>Any-Gram：迈向任意阶的统计语言模型</title>
       <link>https://spaces.ac.cn/archives/12048</link>
-      <description>any-gram：一工具，训练任意阶统计语言模型，一用多用。</description>
+      <description>any-gram：一工多用，任意阶统计语言模型训练工具。</description>
       <guid>https://spaces.ac.cn/archives/12048</guid>
-    </item>
-    <item>
-      <title>如何让GDN2更稳定一些？（三）</title>
-      <link>https://spaces.ac.cn/archives/12045</link>
-      <description>探讨GDN2稳定性，提出直接参数化方案优化椭球投影修正。</description>
-      <guid>https://spaces.ac.cn/archives/12045</guid>
     </item>
     <item>
       <title>向后量子密码学的提前迁移</title>
@@ -278,43 +260,49 @@
     <item>
       <title>一代版本一代神</title>
       <link>https://www.gtdstudy.com/posts/2026-11-01-new-version-new-god/</link>
-      <description>AI短剧新潮流，草根逆袭成神记。</description>
+      <description>AI短剧新版本，草根逆袭成神。</description>
       <guid>https://www.gtdstudy.com/posts/2026-11-01-new-version-new-god/</guid>
     </item>
     <item>
       <title>中秋与国庆</title>
       <link>https://www.gtdstudy.com/posts/2026-10-3-open-your-eye/</link>
-      <description>中秋忆祖孙，国庆观战片。</description>
+      <description>中秋国庆之际，怀念家乡与观影感受交织。</description>
       <guid>https://www.gtdstudy.com/posts/2026-10-3-open-your-eye/</guid>
     </item>
     <item>
       <title>深呼吸</title>
       <link>https://www.gtdstudy.com/posts/2026-09-21-deep-breath/</link>
-      <description>一周内Awesome-Jev仓库星标破千，项目方向迭代迅速。</description>
+      <description>一周内，Awesome-Jev Github 仓库星标破千，项目活跃。</description>
       <guid>https://www.gtdstudy.com/posts/2026-09-21-deep-breath/</guid>
     </item>
     <item>
       <title>人造神明。</title>
       <link>https://roriri.one/2026/12/18/artificial-deities/</link>
-      <description>LLM成为人造神明，引发对智力劳动被取代的担忧。</description>
+      <description>LLM成当代人造神明，引发职业颠覆与价值观反思。</description>
       <guid>https://roriri.one/2026/12/18/artificial-deities/</guid>
     </item>
     <item>
       <title>Axiom 设计系统</title>
       <link>https://roriri.one/2026/10/15/ax-design/</link>
-      <description>初代设计系统趣与美的完美平衡，新版本却失色。</description>
+      <description>初代设计系统趣味与可访问性完美平衡，新系统却失色。</description>
       <guid>https://roriri.one/2026/10/15/ax-design/</guid>
     </item>
     <item>
       <title>我吃到了那颗梦寐以求的小药丸</title>
       <link>https://roriri.one/2026/08/06/adhd-pills/</link>
-      <description>历经波折，患者终于获得治疗ADHD的药物。</description>
+      <description>成功获得ADHD治疗药物，经历波折后重拾希望。</description>
       <guid>https://roriri.one/2026/08/06/adhd-pills/</guid>
+    </item>
+    <item>
+      <title>2026年终总结</title>
+      <link>https://lenciel.com/2026/12/the-last-day-in-2026/</link>
+      <description>总结2026年，反思技术工具开发与使用。</description>
+      <guid>https://lenciel.com/2026/12/the-last-day-in-2026/</guid>
     </item>
     <item>
       <title>Fragments 0x002B</title>
       <link>https://lenciel.com/2026/12/fragments-0x002b/</link>
-      <description>AI时代，新事物横空出世，非模型公司低价产品。</description>
+      <description>AI时代，探寻未来横空出世的新事物。</description>
       <guid>https://lenciel.com/2026/12/fragments-0x002b/</guid>
     </item>
     <item>
@@ -322,12 +310,6 @@
       <link>https://lenciel.com/2026/12/what-i-know-in-2026/</link>
       <description/>
       <guid>https://lenciel.com/2026/12/what-i-know-in-2026/</guid>
-    </item>
-    <item>
-      <title>Fragments 0x002A</title>
-      <link>https://lenciel.com/2026/12/fragments-0x002a/</link>
-      <description>洞见未来，从工具制造者到被塑造。</description>
-      <guid>https://lenciel.com/2026/12/fragments-0x002a/</guid>
     </item>
     <item>
       <title>睡好觉；拉好屎</title>
@@ -384,6 +366,12 @@
       <guid>https://geekplux.com/posts/tide-of-blogs/</guid>
     </item>
     <item>
+      <title>请回答2026</title>
+      <link>https://www.edony.ink/2026/</link>
+      <description>喜欢我的文章，第二欢迎的是留言，第三欢迎的是分享，第四欢迎的是打赏。如果要问第一欢迎的是什么，我的答案是希望你也能开始自己的写作历程，把自己的见闻和思考分享出来，网络上高质量的中文内容，需要大家一起努力。</description>
+      <guid>https://www.edony.ink/2026/</guid>
+    </item>
+    <item>
       <title>句子-20261025</title>
       <link>https://www.edony.ink/sentences-20261025/</link>
       <description>喜欢我的文章，第二欢迎的是留言，第三欢迎的是分享，第四欢迎的是打赏。如果要问第一欢迎的是什么，我的答案是希望你也能开始自己的写作历程，把自己的见闻和思考分享出来，网络上高质量的中文内容，需要大家一起努力。</description>
@@ -394,12 +382,6 @@
       <link>https://www.edony.ink/my-car-called-xiao-lan/</link>
       <description>喜欢我的文章，第二欢迎的是留言，第三欢迎的是分享，第四欢迎的是打赏。如果要问第一欢迎的是什么，我的答案是希望你也能开始自己的写作历程，把自己的见闻和思考分享出来，网络上高质量的中文内容，需要大家一起努力。</description>
       <guid>https://www.edony.ink/my-car-called-xiao-lan/</guid>
-    </item>
-    <item>
-      <title>当Agent在帮你跑任务的时候，你在做什么？</title>
-      <link>https://www.edony.ink/staring-at-agent-attention-residue/</link>
-      <description>喜欢我的文章，第二欢迎的是留言，第三欢迎的是分享，第四欢迎的是打赏。如果要问第一欢迎的是什么，我的答案是希望你也能开始自己的写作历程，把自己的见闻和思考分享出来，网络上高质量的中文内容，需要大家一起努力。</description>
-      <guid>https://www.edony.ink/staring-at-agent-attention-residue/</guid>
     </item>
     <item>
       <title>No.605 虚拟货币简史（中）：中本聪是谁？</title>
@@ -440,19 +422,19 @@
     <item>
       <title>感冒、流感和发烧有什么区别？如何正确用药，避免盲目吃药</title>
       <link>https://battlele.com/cold-flu-fever-medicine-guide/</link>
-      <description>感冒、流感与发烧区别及正确用药指南。</description>
+      <description>了解感冒、流感和发烧的区别，避免盲目用药。</description>
       <guid>https://battlele.com/cold-flu-fever-medicine-guide/</guid>
     </item>
     <item>
       <title>2026 好物分享</title>
       <link>https://battlele.com/2026-buy/</link>
-      <description>2026年好物分享，精选实用好物推荐。</description>
+      <description>2026年好物分享，从饰品到生活用品，实用与美观并存。</description>
       <guid>https://battlele.com/2026-buy/</guid>
     </item>
     <item>
       <title>2026 年度总结</title>
       <link>https://battlele.com/2026-review/</link>
-      <description>一月手搓戒指，二月银牌挂脖，三月相机交易，生活点滴记录。</description>
+      <description>一月元旦新戒指，二月银牌减肥忙，三月相机交易忙。</description>
       <guid>https://battlele.com/2026-review/</guid>
     </item>
     <item>
@@ -494,19 +476,19 @@
     <item>
       <title>2026.12.17</title>
       <link>https://www.justzht.com/2026-12-17/</link>
-      <description>车主拥有四辆豪车，日常以卡宴为主，计划卖掉两辆。</description>
+      <description>车主拥有四辆豪车，卡宴成日常代步首选。</description>
       <guid>https://www.justzht.com/2026-12-17/</guid>
     </item>
     <item>
       <title>2026.12.5</title>
       <link>https://www.justzht.com/2026-12-5/</link>
-      <description>感恩节洛杉矶之旅，车辆维护与二手交易计划。</description>
+      <description>感恩节洛杉矶游玩，修车换胎，准备卖车。</description>
       <guid>https://www.justzht.com/2026-12-5/</guid>
     </item>
     <item>
       <title>2026.11.12</title>
       <link>https://www.justzht.com/2026-11-12/</link>
-      <description>E39失灵，Expedition救急，生活小变故。</description>
+      <description>宝马E39启动失败，手动挡体验课或提前结束。</description>
       <guid>https://www.justzht.com/2026-11-12/</guid>
     </item>
     <item>
