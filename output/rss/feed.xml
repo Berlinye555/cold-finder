@@ -98,19 +98,19 @@
     <item>
       <title>后疫情时代下美国 CS Master 申请纪实</title>
       <link>https://halfrost.com/halfrost_2021/</link>
-      <description>后疫情时代，美国CS Master申请路途坎坷，本文揭秘申请全过程。</description>
+      <description>后疫情时代，美国CS Master申请之路充满挑战，本文分享申请纪实与心得。</description>
       <guid>https://halfrost.com/halfrost_2021/</guid>
     </item>
     <item>
       <title>下一个五年计划起航 ！</title>
       <link>https://halfrost.com/halfrost_2020/</link>
-      <description>回顾2020，武汉抗疫，火神山雷神山奇迹诞生。</description>
+      <description>下一个五年计划启航，回顾2020年疫情与基建奇迹。</description>
       <guid>https://halfrost.com/halfrost_2020/</guid>
     </item>
     <item>
       <title>面试中 LRU / LFU 的青铜与王者</title>
       <link>https://halfrost.com/lru_lfu_interview/</link>
-      <description>剖析面试高频算法题LRU和LFU，解锁缓存淘汰算法奥秘。</description>
+      <description>解析LRU和LFU缓存淘汰算法，揭秘面试难题。</description>
       <guid>https://halfrost.com/lru_lfu_interview/</guid>
     </item>
     <item>
@@ -132,6 +132,12 @@
       <guid>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html</guid>
     </item>
     <item>
+      <title>新年写给自己（2027）</title>
+      <link>https://www.hecaitou.com/2027/01/note-to-self-2027.html</link>
+      <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
+      <guid>https://www.hecaitou.com/2027/01/note-to-self-2027.html</guid>
+    </item>
+    <item>
       <title>我们 2027 见</title>
       <link>https://www.hecaitou.com/2026/12/see-you-in-2027.html</link>
       <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
@@ -144,10 +150,22 @@
       <guid>https://www.hecaitou.com/2026/12/the-long-year-of-2026.html</guid>
     </item>
     <item>
-      <title>怎样成为一名二手 CD 垃圾佬</title>
-      <link>https://www.hecaitou.com/2026/12/a-guide-to-used-cd-bin-diving.html</link>
-      <description>在今天重新审视博客，发现博客还是有其他互联网产品所替代不了的优势。详见文章：《[重开博客](</description>
-      <guid>https://www.hecaitou.com/2026/12/a-guide-to-used-cd-bin-diving.html</guid>
+      <title>是微服务架构不香还是云不香？</title>
+      <link>https://coolshell.cn/articles/22422.html</link>
+      <description>骨灰级程序员。擅长领域：专注底层，C++，JAVA，UNIX/LINUX等。</description>
+      <guid>https://coolshell.cn/articles/22422.html</guid>
+    </item>
+    <item>
+      <title>我看ChatGPT: 为啥谷歌掉了千亿美金</title>
+      <link>https://coolshell.cn/articles/22398.html</link>
+      <description>骨灰级程序员。擅长领域：专注底层，C++，JAVA，UNIX/LINUX等。</description>
+      <guid>https://coolshell.cn/articles/22398.html</guid>
+    </item>
+    <item>
+      <title>聊聊 nostr 和 审查</title>
+      <link>https://coolshell.cn/articles/22367.html</link>
+      <description>骨灰级程序员。擅长领域：专注底层，C++，JAVA，UNIX/LINUX等。</description>
+      <guid>https://coolshell.cn/articles/22367.html</guid>
     </item>
     <item>
       <title>2016 年，我做过一次 AI 写代码创业</title>
@@ -206,19 +224,19 @@
     <item>
       <title>谈谈Any-Gram的重构和拓展</title>
       <link>https://spaces.ac.cn/archives/12054</link>
-      <description>Any-Gram重构升级至0.2.0，优化Tokenizer训练算法。</description>
+      <description>Any-Gram重构升级，版本0.2.0发布，优化Tokenizer训练算法。</description>
       <guid>https://spaces.ac.cn/archives/12054</guid>
     </item>
     <item>
       <title>BytePiece 1.0.0：通往高阶分词之路</title>
       <link>https://spaces.ac.cn/archives/12052</link>
-      <description>BytePiece 1.0.0版发布，引入高阶训练算法，迈向分词新里程碑。</description>
+      <description>BytePiece 1.0.0版发布，引入高阶训练算法，迈向分词新里程。</description>
       <guid>https://spaces.ac.cn/archives/12052</guid>
     </item>
     <item>
       <title>Any-Gram：迈向任意阶的统计语言模型</title>
       <link>https://spaces.ac.cn/archives/12048</link>
-      <description>any-gram：一工多用，任意阶统计语言模型训练工具。</description>
+      <description>any-gram：一工具，任意阶统计语言模型训练。</description>
       <guid>https://spaces.ac.cn/archives/12048</guid>
     </item>
     <item>
@@ -260,49 +278,49 @@
     <item>
       <title>一代版本一代神</title>
       <link>https://www.gtdstudy.com/posts/2026-11-01-new-version-new-god/</link>
-      <description>AI短剧新版本，草根逆袭成神。</description>
+      <description>AI短剧成新趋势，草根逆袭成神。</description>
       <guid>https://www.gtdstudy.com/posts/2026-11-01-new-version-new-god/</guid>
     </item>
     <item>
       <title>中秋与国庆</title>
       <link>https://www.gtdstudy.com/posts/2026-10-3-open-your-eye/</link>
-      <description>中秋国庆之际，怀念家乡与观影感受交织。</description>
+      <description>中秋国庆双节思念，回忆与电影共鸣。</description>
       <guid>https://www.gtdstudy.com/posts/2026-10-3-open-your-eye/</guid>
     </item>
     <item>
       <title>深呼吸</title>
       <link>https://www.gtdstudy.com/posts/2026-09-21-deep-breath/</link>
-      <description>一周内，Awesome-Jev Github 仓库星标破千，项目活跃。</description>
+      <description>一周内Awesome-Jev仓库星标破千，探索信息迭代速度与议题循环。</description>
       <guid>https://www.gtdstudy.com/posts/2026-09-21-deep-breath/</guid>
     </item>
     <item>
       <title>人造神明。</title>
       <link>https://roriri.one/2026/12/18/artificial-deities/</link>
-      <description>LLM成当代人造神明，引发职业颠覆与价值观反思。</description>
+      <description>LLM成人造神明，技术进步引发职业危机与价值观反思。</description>
       <guid>https://roriri.one/2026/12/18/artificial-deities/</guid>
     </item>
     <item>
       <title>Axiom 设计系统</title>
       <link>https://roriri.one/2026/10/15/ax-design/</link>
-      <description>初代设计系统趣味与可访问性完美平衡，新系统却失色。</description>
+      <description>初代设计系统趣与美的平衡，新系统却失了灵魂。</description>
       <guid>https://roriri.one/2026/10/15/ax-design/</guid>
     </item>
     <item>
       <title>我吃到了那颗梦寐以求的小药丸</title>
       <link>https://roriri.one/2026/08/06/adhd-pills/</link>
-      <description>成功获得ADHD治疗药物，经历波折后重拾希望。</description>
+      <description>患者克服重重阻碍，终于获得ADHD治疗药物。</description>
       <guid>https://roriri.one/2026/08/06/adhd-pills/</guid>
     </item>
     <item>
       <title>2026年终总结</title>
       <link>https://lenciel.com/2026/12/the-last-day-in-2026/</link>
-      <description>总结2026年，反思技术工具开发与使用。</description>
+      <description>2026年终总结：技术工具开发需规约，否则文化传承将受损。</description>
       <guid>https://lenciel.com/2026/12/the-last-day-in-2026/</guid>
     </item>
     <item>
       <title>Fragments 0x002B</title>
       <link>https://lenciel.com/2026/12/fragments-0x002b/</link>
-      <description>AI时代，探寻未来横空出世的新事物。</description>
+      <description>AI时代，新事物横空出世，非模型公司低价产品。</description>
       <guid>https://lenciel.com/2026/12/fragments-0x002b/</guid>
     </item>
     <item>
@@ -420,22 +438,22 @@
       <guid>https://wangrufei.com/archives/402</guid>
     </item>
     <item>
+      <title>2027 个体工商户报税指南：经营所得表申报记录</title>
+      <link>https://battlele.com/individual-business-tax-guide/</link>
+      <description>个体工商户经营所得申报，需通过自然人电子税务局Web端办理。</description>
+      <guid>https://battlele.com/individual-business-tax-guide/</guid>
+    </item>
+    <item>
       <title>感冒、流感和发烧有什么区别？如何正确用药，避免盲目吃药</title>
       <link>https://battlele.com/cold-flu-fever-medicine-guide/</link>
-      <description>了解感冒、流感和发烧的区别，避免盲目用药。</description>
+      <description>了解感冒、流感和发烧的区别，正确用药，避免盲目治疗。</description>
       <guid>https://battlele.com/cold-flu-fever-medicine-guide/</guid>
     </item>
     <item>
       <title>2026 好物分享</title>
       <link>https://battlele.com/2026-buy/</link>
-      <description>2026年好物分享，从饰品到生活用品，实用与美观并存。</description>
+      <description>2026年好物分享，精选实用好物推荐。</description>
       <guid>https://battlele.com/2026-buy/</guid>
-    </item>
-    <item>
-      <title>2026 年度总结</title>
-      <link>https://battlele.com/2026-review/</link>
-      <description>一月元旦新戒指，二月银牌减肥忙，三月相机交易忙。</description>
-      <guid>https://battlele.com/2026-review/</guid>
     </item>
     <item>
       <title>About</title>
@@ -476,19 +494,19 @@
     <item>
       <title>2026.12.17</title>
       <link>https://www.justzht.com/2026-12-17/</link>
-      <description>车主拥有四辆豪车，卡宴成日常代步首选。</description>
+      <description>车主分享四辆豪车，日常驾驶以卡宴为主。</description>
       <guid>https://www.justzht.com/2026-12-17/</guid>
     </item>
     <item>
       <title>2026.12.5</title>
       <link>https://www.justzht.com/2026-12-5/</link>
-      <description>感恩节洛杉矶游玩，修车换胎，准备卖车。</description>
+      <description>感恩节洛杉矶游玩，修车换胎，二手市场计划，感冒中。</description>
       <guid>https://www.justzht.com/2026-12-5/</guid>
     </item>
     <item>
       <title>2026.11.12</title>
       <link>https://www.justzht.com/2026-11-12/</link>
-      <description>宝马E39启动失败，手动挡体验课或提前结束。</description>
+      <description>E39失灵，Expedition救急，年末不搬家，考虑换车。</description>
       <guid>https://www.justzht.com/2026-11-12/</guid>
     </item>
     <item>
